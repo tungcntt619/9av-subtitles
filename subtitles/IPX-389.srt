@@ -1,0 +1,4896 @@
+1
+00:00:01,000 --> 00:00:01,052
+P
+
+2
+00:00:01,053 --> 00:00:01,105
+Pr
+
+3
+00:00:01,106 --> 00:00:01,158
+Pre
+
+4
+00:00:01,159 --> 00:00:01,211
+Pres
+
+5
+00:00:01,212 --> 00:00:01,264
+Prese
+
+6
+00:00:01,265 --> 00:00:01,317
+Presen
+
+7
+00:00:01,318 --> 00:00:01,370
+Present
+
+8
+00:00:01,371 --> 00:00:01,423
+Presente
+
+9
+00:00:01,424 --> 00:00:01,475
+Presented
+
+10
+00:00:01,476 --> 00:00:01,528
+Presented
+
+11
+00:00:01,529 --> 00:00:01,581
+<font face="a gothic 16" color="
+
+12
+00:00:01,582 --> 00:00:01,634
+Presented by
+
+13
+00:00:01,635 --> 00:00:01,687
+Presented by
+
+14
+00:00:01,688 --> 00:00:01,740
+Presented by
+
+15
+00:00:01,741 --> 00:00:01,793
+Presented by
+I
+
+16
+00:00:01,794 --> 00:00:01,846
+Presented by
+ID
+
+17
+00:00:01,847 --> 00:00:01,899
+Presented by
+HERE
+
+18
+00:00:01,900 --> 00:00:01,952
+Presented by
+IDEA
+
+19
+00:00:01,953 --> 00:00:02,005
+<font face="a gothic 16" color="
+IDEAP
+
+20
+00:00:02,006 --> 00:00:02,058
+Presented by
+IDEAPO
+
+21
+00:00:02,059 --> 00:00:02,111
+Presented by
+IDEAPOC
+
+22
+00:00:02,112 --> 00:00:02,164
+Presented by
+IDEAPOCK
+
+23
+00:00:02,165 --> 00:00:02,217
+Presented by
+IDEAPOCKE
+
+24
+00:00:02,218 --> 00:00:02,270
+Presented by
+IDEAPOCKET
+
+25
+00:00:02,271 --> 00:00:02,323
+Presented by
+IDEAPOCKET
+
+26
+00:00:02,324 --> 00:00:02,375
+<font face="a gothic 16" color="
+IDEAPOCKET
+
+27
+00:00:02,376 --> 00:00:02,428
+Presented by
+IDEAPOCKET
+(
+
+28
+00:00:02,429 --> 00:00:02,481
+Presented by
+IDEAPOCKET
+(Ah
+
+29
+00:00:02,482 --> 00:00:02,534
+Presented by
+IDEAPOCKET
+(Child
+
+30
+00:00:02,535 --> 00:00:02,587
+Presented by
+IDEAPOCKET
+(ID
+
+31
+00:00:02,588 --> 00:00:02,640
+Presented by
+IDEAPOCKET
+(idea
+
+32
+00:00:02,641 --> 00:00:02,693
+Presented by
+IDEAPOCKET
+(Idea for
+
+33
+00:00:02,694 --> 00:00:02,746
+Presented by
+IDEAPOCKET
+(Idea pocket
+
+34
+00:00:02,747 --> 00:00:02,799
+Presented by
+IDEAPOCKET
+(Idea pocket)
+
+35
+00:00:02,800 --> 00:00:03,000
+Presented by
+IDEAPOCKET
+(Idea pocket)
+
+36
+00:00:03,821 --> 00:00:06,289
+IPX-389
+JAMAKAV.COM Ab Subtitles=Muni
+
+37
+00:00:07,195 --> 00:00:11,396
+10:30 pm
+
+38
+00:00:39,715 --> 00:00:39,793
+Exodus
+
+39
+00:00:39,794 --> 00:00:39,872
+Business trip
+
+40
+00:00:39,873 --> 00:00:39,951
+<font face="a gothic 16" color="
+
+41
+00:00:39,952 --> 00:00:40,030
+Destination
+
+42
+00:00:40,031 --> 00:00:40,108
+Destination
+
+43
+00:00:40,109 --> 00:00:40,187
+Destination
+section
+
+44
+00:00:40,188 --> 00:00:40,266
+Destination
+Fold
+
+45
+00:00:40,267 --> 00:00:40,345
+Destination
+Two-fold
+
+46
+00:00:40,346 --> 00:00:40,424
+Destination
+Two-fold
+
+47
+00:00:40,425 --> 00:00:40,503
+<font face="a gothic 16" color="
+Mourning
+
+48
+00:00:40,504 --> 00:00:40,582
+Destination
+A sergeant's boss
+
+49
+00:00:40,583 --> 00:00:40,661
+Destination
+To the boss
+
+50
+00:00:40,662 --> 00:00:40,740
+Destination
+To the boss
+
+51
+00:00:40,741 --> 00:00:40,818
+Destination
+Night on the boss
+
+52
+00:00:40,819 --> 00:00:40,897
+Destination
+<font color="
+
+53
+00:00:40,898 --> 00:00:40,976
+Destination
+Overnight at the boss
+
+54
+00:00:40,977 --> 00:00:41,055
+Destination
+Couple overnight at the boss
+
+55
+00:00:41,056 --> 00:00:41,134
+Destination
+A few times overnight at the boss
+
+56
+00:00:41,135 --> 00:00:41,213
+Destination
+A few times overnight at my boss
+
+57
+00:00:41,214 --> 00:00:41,292
+Destination
+Over and over again at my boss
+
+58
+00:00:41,293 --> 00:00:41,371
+<font face="a gothic 16" color="
+Over and over again at my boss
+
+59
+00:00:41,372 --> 00:00:41,449
+Destination
+I'm losing many times over night to my boss.
+
+60
+00:00:41,450 --> 00:00:41,528
+Destination
+I've been jealous of my boss over and over again.
+
+61
+00:00:41,529 --> 00:00:41,607
+Destination
+I've been jealous of my boss over and over again.
+
+62
+00:00:41,608 --> 00:00:41,686
+Destination
+I'm buying it many times overnight at my boss
+
+63
+00:00:41,687 --> 00:00:41,765
+<font face="a gothic 16" color="
+Creampie several times over night in a boss
+
+64
+00:00:41,766 --> 00:00:41,844
+Destination
+Creampie several times over night in a boss
+
+65
+00:00:41,845 --> 00:00:41,923
+Destination
+I've been creampied many times overnight at my boss
+
+66
+00:00:41,924 --> 00:00:42,002
+Destination
+I've been creampied many times overnight at my boss
+
+67
+00:00:42,003 --> 00:00:42,081
+Destination
+<font color="
+
+68
+00:00:42,082 --> 00:00:42,159
+Destination
+Newcomer who has been creampied many times overnight by the boss
+
+69
+00:00:42,160 --> 00:00:42,238
+Destination
+Newcomer who has been creampied many times overnight by the boss
+
+70
+00:00:42,239 --> 00:00:42,317
+Destination
+Newcomer woman who has been creampied many times overnight by a boss
+
+71
+00:00:42,318 --> 00:00:42,396
+Destination
+A newcomer woman who has been creampied many times over night by a boss
+
+72
+00:00:42,397 --> 00:00:42,475
+<font face="a gothic 16" color="
+A newcomer woman who has been creampied many times over night by a boss
+
+73
+00:00:42,476 --> 00:00:42,554
+Destination
+Newcomer woman who has been creampied many times overnight to the boss of a desperate
+
+74
+00:00:42,555 --> 00:00:42,633
+Destination
+Newcomer woman employee who was creampied many times overnight by the boss of the temple
+
+75
+00:00:42,634 --> 00:00:42,712
+Destination
+Newcomer woman employee who was creampied many times overnight by the boss of the temple
+
+76
+00:00:42,713 --> 00:00:42,791
+Destination
+<font color="
+
+77
+00:00:42,792 --> 00:00:42,869
+Destination
+Newcomer woman temple light that has been creampied many times overnight at a boss
+
+78
+00:00:42,870 --> 00:00:42,948
+Destination
+Newcomer woman temple light that has been creampied many times overnight at a boss
+
+79
+00:00:42,949 --> 00:00:43,027
+Destination
+Newcomer woman who has been creampied many times overnight at the boss of the temple piles up temple lights
+
+80
+00:00:43,028 --> 00:00:43,106
+Destination
+<font color="
+
+81
+00:00:43,107 --> 00:00:43,185
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+
+82
+00:00:43,186 --> 00:00:43,264
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+
+83
+00:00:43,265 --> 00:00:43,343
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+I
+
+84
+00:00:43,344 --> 00:00:43,422
+Destination
+<font color="
+IP
+
+85
+00:00:43,423 --> 00:00:43,500
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX
+
+86
+00:00:43,501 --> 00:00:43,579
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-
+
+87
+00:00:43,580 --> 00:00:43,658
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-3
+
+88
+00:00:43,659 --> 00:00:43,737
+Destination
+<font color="
+IPX-38
+
+89
+00:00:43,738 --> 00:00:43,816
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389
+
+90
+00:00:43,817 --> 00:00:43,895
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389
+
+91
+00:00:43,896 --> 00:00:43,974
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389
+
+92
+00:00:43,975 --> 00:00:44,053
+Destination
+<font color="
+IPX-389 Ah
+
+93
+00:00:44,054 --> 00:00:44,132
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Arca
+
+94
+00:00:44,133 --> 00:00:44,210
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari
+
+95
+00:00:44,211 --> 00:00:44,289
+Destination
+<font color="
+IPX-389 Akari
+
+96
+00:00:44,290 --> 00:00:44,368
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akaritsu
+
+97
+00:00:44,369 --> 00:00:44,447
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsum
+
+98
+00:00:44,448 --> 00:00:44,526
+Destination
+<font color="
+IPX-389 Akari Tsumugi
+
+99
+00:00:44,527 --> 00:00:45,027
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsumugi
+
+100
+00:00:46,840 --> 00:00:49,269
+(16 hours ago)
+
+101
+00:00:52,357 --> 00:00:54,497
+At 6:30 in the morning...before work
+
+102
+00:00:58,052 --> 00:00:59,341
+-Hello~
+-Hello~
+
+103
+00:00:59,747 --> 00:01:01,317
+-Are you ready to go to work?
+- Huh
+
+104
+00:01:04,932 --> 00:01:06,425
+- There are a lot of dishes
+
+105
+00:01:10,097 --> 00:01:12,940
+-Morning coffee here~
+- Thanks
+
+106
+00:01:13,902 --> 00:01:18,285
+-Uh- Is it a business trip today?
+-Yeah. It's a business trip.
+
+107
+00:01:18,988 --> 00:01:21,980
+-There's an important business partner at the company today.
+
+108
+00:01:22,205 --> 00:01:23,806
+- ah-ha, I see
+
+109
+00:01:25,221 --> 00:01:27,236
+-I'll be late again today
+
+110
+00:01:28,823 --> 00:01:30,846
+-Then I must wait today.
+
+111
+00:01:41,304 --> 00:01:43,874
+-Then I'll go to the company~
+-Yeah~ Be careful
+
+112
+00:01:44,945 --> 00:01:46,554
+-Come in early today.
+- Huh.
+
+113
+00:01:48,772 --> 00:01:50,780
+-I'm going~
+- I will be back!
+
+114
+00:01:58,408 --> 00:02:00,455
+-Current time 4:30
+<font color="
+
+115
+00:02:03,331 --> 00:02:06,322
+-Give me time for the contract today
+-Thank you very much for your help.
+
+116
+00:02:07,348 --> 00:02:11,221
+-In our words
+-All of us would like to.
+
+117
+00:02:28,407 --> 00:02:29,720
+-Current time 5:30
+(Restaurant)
+
+118
+00:02:30,475 --> 00:02:34,725
+-You had a hard time!
+-I had a hard time! Cheers. Cheers. Cheers..!!
+
+119
+00:02:40,955 --> 00:02:42,830
+-Kiya~ It tastes good.
+
+120
+00:02:44,485 --> 00:02:50,508
+Hey- Manager always takes good care of me
+- Thank you very much
+
+121
+00:02:50,931 --> 00:02:52,665
+-Everyone suffered today.
+
+122
+00:02:53,254 --> 00:02:55,465
+- the boss's word
+
+123
+00:02:55,887 --> 00:02:59,043
+-Chief, I was really anxious today.
+
+124
+00:02:59,778 --> 00:03:01,791
+-This person is worried.
+
+125
+00:03:02,174 --> 00:03:03,565
+-I'm really glad.
+-I'm really glad.
+
+126
+00:03:03,987 --> 00:03:06,073
+-The deal was unstable today.
+
+127
+00:03:06,190 --> 00:03:11,229
+-I was anxious
+-I succeeded thanks to my colleagues.
+
+128
+00:03:11,422 --> 00:03:13,781
+- Thank you.
+- Thank you.
+
+129
+00:03:20,498 --> 00:03:23,701
+-I'm glad today's deal was successful~
+
+130
+00:03:24,297 --> 00:03:26,835
+-Of course not~
+
+131
+00:03:27,686 --> 00:03:33,334
+-But if you made a mistake today
+-It was going to be a big deal again.
+
+132
+00:03:36,600 --> 00:03:42,343
+-I'm glad today was fine.
+-I'll do better in the future.
+
+133
+00:03:43,000 --> 00:03:45,976
+-Let the pretty team leader endure it~
+
+134
+00:03:47,219 --> 00:03:49,726
+- Yes
+-Right~
+
+135
+00:03:49,860 --> 00:03:52,711
+- right
+- it's not like that?
+
+136
+00:04:01,137 --> 00:04:03,395
+-Hey Akari, is it okay to drink like that?
+
+137
+00:04:03,975 --> 00:04:06,568
+-Ah.. I drank quickly without my knowledge.
+
+138
+00:04:09,511 --> 00:04:10,902
+-Drinking well.
+
+139
+00:04:11,222 --> 00:04:13,097
+-Drink well.
+-Drink well.
+
+140
+00:04:14,065 --> 00:04:15,541
+-Drink it too.
+
+141
+00:04:16,268 --> 00:04:18,228
+-This one is drunk again.
+
+142
+00:04:21,324 --> 00:04:25,567
+-Is it a good day today
+-You should do this~
+
+143
+00:04:29,495 --> 00:04:33,552
+<font face="a gothic 16">(current time 7:20 pm)</font>
+
+144
+00:04:34,730 --> 00:04:35,986
+-Hello~
+
+145
+00:04:36,574 --> 00:04:38,800
+-Hello~
+-Hello~
+
+146
+00:04:39,495 --> 00:04:41,651
+-You still have a dinner table?
+
+147
+00:04:42,362 --> 00:04:44,026
+-Eh? How did you know
+
+148
+00:04:44,471 --> 00:04:46,097
+-Isn't that heavy?
+
+149
+00:04:46,541 --> 00:04:48,074
+-I think it's a little drunk
+
+150
+00:04:48,503 --> 00:04:50,362
+-Eh~?
+-I didn't drink it.
+
+151
+00:04:50,511 --> 00:04:53,034
+- no no
+-I think I've already had a lot of alcohol.
+
+152
+00:04:53,958 --> 00:04:54,980
+- Well..
+
+153
+00:04:55,223 --> 00:04:57,074
+-Yes, don't drink too much
+-Yes~
+
+154
+00:04:57,583 --> 00:04:59,136
+- I think it's starting now
+
+155
+00:04:59,232 --> 00:05:00,443
+-It's like starting now?
+- Huh
+
+156
+00:05:00,818 --> 00:05:02,652
+-I really want you..
+
+157
+00:05:03,681 --> 00:05:07,220
+-Ah,
+-What is your presentation at the company?
+
+158
+00:05:09,180 --> 00:05:12,625
+-It was a presentation.
+- Huh
+
+159
+00:05:12,790 --> 00:05:16,384
+-Working in a company
+-I felt like this
+
+160
+00:05:18,154 --> 00:05:21,482
+-Isn't it wrong to present again?
+- right?
+
+161
+00:05:23,018 --> 00:05:23,792
+- What..
+
+162
+00:05:24,715 --> 00:05:26,651
+-Why do you say that?
+
+163
+00:05:26,861 --> 00:05:29,213
+- Oh, I'm sorry
+-I made a mistake without knowing it.
+
+164
+00:05:29,526 --> 00:05:31,863
+- So are you angry now?
+
+165
+00:05:33,257 --> 00:05:33,913
+- no....
+
+166
+00:05:34,231 --> 00:05:36,444
+-Can't I get angry right now?
+
+167
+00:05:36,624 --> 00:05:38,348
+-I don't think you need to be angry.
+
+168
+00:05:38,451 --> 00:05:40,397
+-It's not angry.
+
+169
+00:05:42,203 --> 00:05:44,789
+-I really stopped. I'm going to hang up.
+
+170
+00:05:44,930 --> 00:05:46,300
+- Wait a minute
+- Wait a minute
+
+171
+00:05:52,934 --> 00:05:54,004
+-I made a mistake...
+
+172
+00:05:59,108 --> 00:06:00,631
+-The customer was okay today.
+
+173
+00:06:00,717 --> 00:06:02,530
+-I'm glad it worked out.
+- Yeah
+
+174
+00:06:03,154 --> 00:06:06,138
+-I'm really glad.
+-Thank goodness.
+
+175
+00:06:10,050 --> 00:06:11,371
+-Let's do better next time.
+-You should do well
+
+176
+00:06:11,590 --> 00:06:13,168
+-It's really good.
+-After a while
+
+177
+00:06:13,505 --> 00:06:16,075
+- Iknow, right
+-It was really good today.
+
+178
+00:06:20,789 --> 00:06:22,977
+-Akari
+- It's okay?
+
+179
+00:06:23,555 --> 00:06:25,094
+-I think I'm drunk.
+
+180
+00:06:25,984 --> 00:06:28,242
+-I fought on the phone with my husband.
+
+181
+00:06:30,648 --> 00:06:32,693
+-What was it about?
+
+182
+00:06:33,127 --> 00:06:35,550
+-Uh... you fought your husband on the phone?
+
+183
+00:06:36,299 --> 00:06:37,322
+-Why did you fight?
+
+184
+00:06:41,096 --> 00:06:42,455
+-My husband is unemployed.
+
+185
+00:06:43,198 --> 00:06:45,916
+- Yeah? Jobless?
+-Jobless?
+
+186
+00:06:46,824 --> 00:06:48,175
+-You're unemployed?
+
+187
+00:06:48,291 --> 00:06:50,384
+<font face="a Gothic 16">- I quit my job and remain unemployed</font>
+
+188
+00:06:51,219 --> 00:06:53,407
+-Are you out of work?
+-It's unemployed
+
+189
+00:06:54,250 --> 00:06:55,966
+-It's a pig
+
+190
+00:06:56,344 --> 00:06:57,703
+- Sigh..
+
+191
+00:06:59,367 --> 00:07:02,561
+-I'll give you a drink
+-Have a drink
+
+192
+00:07:03,115 --> 00:07:04,521
+-At that time, you should drink.
+
+193
+00:07:05,950 --> 00:07:08,637
+-Misunderstanding
+-It doesn't make any sense.
+
+194
+00:07:09,703 --> 00:07:12,663
+- Misunderstanding?
+-Are you misunderstanding?
+
+195
+00:07:13,648 --> 00:07:16,070
+-I think I realized today
+
+196
+00:07:17,370 --> 00:07:20,237
+-Akari
+-I'm very angry.
+
+197
+00:07:20,823 --> 00:07:22,613
+-That's really embarrassing.
+
+198
+00:07:23,256 --> 00:07:25,358
+- Now don't worry
+-Let's drink again.
+
+199
+00:07:25,495 --> 00:07:26,823
+-Let's drink.
+-Cheers together
+
+200
+00:07:27,229 --> 00:07:29,033
+-Cheers~
+-Cheers~
+
+201
+00:07:35,249 --> 00:07:38,272
+-It tastes really good~
+-It tastes good~
+
+202
+00:08:02,128 --> 00:08:05,597
+-8:50
+
+203
+00:08:05,714 --> 00:08:08,433
+-The drink is really good
+- okay? Drink more / yeah
+
+204
+00:08:08,949 --> 00:08:10,387
+-You're really good.
+
+205
+00:08:10,668 --> 00:08:12,137
+-Drink well and cool
+
+206
+00:08:16,985 --> 00:08:20,384
+-Drink without drinking alcohol
+-Yes, yes.
+
+207
+00:08:26,650 --> 00:08:31,454
+-Hey, please give me a drink.
+-Yeah, I have to give it more
+
+208
+00:08:31,768 --> 00:08:33,440
+- Thank you~
+
+209
+00:08:34,639 --> 00:08:36,287
+-Now get a drink~
+
+210
+00:08:36,763 --> 00:08:40,131
+-Oh, please get a drink
+-Thank you
+
+211
+00:08:41,483 --> 00:08:43,996
+-Thank you
+-Oh, it's really nice.
+
+212
+00:08:44,308 --> 00:08:46,206
+-Nice to see
+-Nice to see.
+
+213
+00:08:46,291 --> 00:08:48,478
+-It's good with the manager.
+-Ah, it's good
+
+214
+00:08:48,674 --> 00:08:51,705
+-Ah, it's delicious~
+-Oh, you have to drink everything!
+
+215
+00:08:53,627 --> 00:08:56,127
+-Oh, you're taking a one-shot~
+
+216
+00:08:56,705 --> 00:08:58,049
+-Awesome~
+
+217
+00:08:58,430 --> 00:09:00,336
+-Awesome
+-How much
+
+218
+00:09:01,000 --> 00:09:02,719
+- Akari sake you drink well
+
+219
+00:09:02,891 --> 00:09:05,273
+- Yeah? I'm drinking wrong~
+-Drink well and drink well~
+
+220
+00:09:05,563 --> 00:09:07,320
+-Good drink.
+-Yes, yes.
+
+221
+00:09:07,942 --> 00:09:09,433
+-Akari
+-Please give me a drink too~
+
+222
+00:09:09,668 --> 00:09:10,879
+-Eh... don't come near me
+
+223
+00:09:11,129 --> 00:09:13,106
+-Give that employee a drink~
+-No~
+
+224
+00:09:13,241 --> 00:09:14,444
+-No no~
+
+225
+00:09:15,550 --> 00:09:18,674
+- No
+-I really hate it.
+
+226
+00:09:18,958 --> 00:09:21,458
+-I also have a drink.
+-Give me a drink~ / No
+
+227
+00:09:21,900 --> 00:09:24,580
+-Ah~ Please give me a drink~
+-Give me a drink~
+
+228
+00:09:24,736 --> 00:09:26,599
+<font face="a Gothic 16">- Please give me a drink~
+-Give me a drink~
+
+229
+00:09:26,670 --> 00:09:29,225
+-Oh, manager is good~
+-Have a glass of Akari.
+
+230
+00:09:29,494 --> 00:09:32,260
+-Ah~ Thank you~
+-Drink all the time~
+
+231
+00:09:32,355 --> 00:09:34,207
+-I envy you~
+-Envy~
+
+232
+00:09:36,089 --> 00:09:39,026
+-I'll drink the rest
+-Me and me too~
+
+233
+00:09:39,550 --> 00:09:41,667
+-Me too~
+-Me too~
+
+234
+00:09:42,246 --> 00:09:45,409
+- go away!
+-I'm ugly~
+
+235
+00:09:57,343 --> 00:09:59,546
+-Ah cool~
+
+236
+00:10:00,217 --> 00:10:03,427
+-So alone
+-Drink with people.
+
+237
+00:10:04,131 --> 00:10:05,631
+-Drink with people.
+
+238
+00:10:05,740 --> 00:10:07,115
+- with people?
+- Huh
+
+239
+00:10:07,288 --> 00:10:09,264
+-Look over there.
+-I'm completely drunk.
+
+240
+00:10:09,623 --> 00:10:10,920
+-That's completely wrong.
+
+241
+00:10:11,053 --> 00:10:12,975
+-Don't mind
+-We drink~
+
+242
+00:10:13,068 --> 00:10:14,247
+-Is that so?
+
+243
+00:10:21,341 --> 00:10:22,645
+-Oh, this is alcohol!
+
+244
+00:10:22,919 --> 00:10:25,403
+-This is alcohol~
+
+245
+00:10:26,247 --> 00:10:27,888
+-Ah really..
+
+246
+00:10:30,080 --> 00:10:31,814
+-Who is this?
+
+247
+00:10:32,139 --> 00:10:33,600
+-I'm on the phone.
+-Did you call Akari?
+
+248
+00:10:34,126 --> 00:10:35,525
+- Hello?
+
+249
+00:10:38,929 --> 00:10:40,335
+- Hello?
+
+250
+00:10:41,128 --> 00:10:42,245
+- Hello?
+
+251
+00:10:42,777 --> 00:10:45,995
+-Sorry
+-I'm Akari's husband.
+
+252
+00:10:46,891 --> 00:10:48,019
+-Akari?
+
+253
+00:10:48,954 --> 00:10:50,862
+-Yes ah.
+-Akari.
+
+254
+00:10:51,008 --> 00:10:53,079
+-I can't answer the phone right now.
+
+255
+00:10:54,549 --> 00:10:56,354
+-Could you please change the akari?
+
+256
+00:10:56,761 --> 00:10:59,566
+-Oh, could you call me now?
+
+257
+00:11:00,526 --> 00:11:02,689
+-Ah, it's delicious~
+-Can you wait a minute?
+
+258
+00:11:03,713 --> 00:11:04,697
+- Ah. Yeah
+
+259
+00:11:04,901 --> 00:11:06,401
+-Chief, salty~
+-Salty ~
+
+260
+00:11:07,016 --> 00:11:08,976
+-Cheers~
+-Cheers~
+
+261
+00:11:10,109 --> 00:11:11,664
+- you can see it well.
+
+262
+00:11:12,180 --> 00:11:13,766
+-Hey Akari!
+
+263
+00:11:13,914 --> 00:11:15,289
+-I'm taking a video over there.
+
+264
+00:11:15,415 --> 00:11:16,907
+-Hey Akari!
+
+265
+00:11:17,132 --> 00:11:18,492
+-Drink it.
+
+266
+00:11:18,798 --> 00:11:20,267
+- Hey!
+
+267
+00:11:21,023 --> 00:11:22,680
+-This person
+
+268
+00:11:23,000 --> 00:11:24,367
+-Are you watching?
+
+269
+00:11:24,836 --> 00:11:27,007
+-Good drink of Akari.
+
+270
+00:11:27,156 --> 00:11:29,374
+-I really can't do this
+
+271
+00:11:29,870 --> 00:11:30,949
+- Hey
+
+272
+00:11:32,535 --> 00:11:34,934
+-Ah good~
+-Really good~
+
+273
+00:11:35,262 --> 00:11:37,019
+-Are you a financial god now?
+
+274
+00:11:37,270 --> 00:11:38,582
+- Is Akari really good?
+
+275
+00:11:38,785 --> 00:11:40,434
+-Is this man a financial god now?
+
+276
+00:11:41,688 --> 00:11:43,830
+-Manager~
+- Yes?
+
+277
+00:11:47,826 --> 00:11:49,709
+- Hey! Akari this person is really
+
+278
+00:11:51,313 --> 00:11:52,515
+- Hey!
+
+279
+00:11:55,050 --> 00:11:57,729
+-Hey, don't you wake up?
+-Akari
+
+280
+00:11:58,096 --> 00:11:59,385
+-The video is good~
+
+281
+00:12:00,120 --> 00:12:03,081
+-Hey Akari
+-Sounds like a call?
+
+282
+00:12:03,559 --> 00:12:04,895
+-I'm on the phone.
+
+283
+00:12:05,052 --> 00:12:07,989
+- telephone?
+-Take it away.
+
+284
+00:12:08,247 --> 00:12:09,864
+-Have a drink.
+
+285
+00:12:10,115 --> 00:12:11,278
+-Tsumugi!
+
+286
+00:12:11,459 --> 00:12:12,490
+- Hey!
+
+287
+00:12:12,662 --> 00:12:13,818
+- fun
+
+288
+00:12:15,013 --> 00:12:16,427
+-Did you hang up?
+
+289
+00:12:19,929 --> 00:12:21,530
+-Is this person hanging up?
+
+290
+00:12:22,647 --> 00:12:23,952
+-Is this a financial god?
+
+291
+00:12:31,311 --> 00:12:33,943
+-Hey Akari!
+-Okiho! I have to go!
+
+292
+00:12:34,491 --> 00:12:35,702
+-Akari!
+
+293
+00:12:36,273 --> 00:12:38,344
+-No, no, no!
+
+294
+00:12:38,860 --> 00:12:40,484
+-I have to go home!
+
+295
+00:12:42,046 --> 00:12:43,561
+-Let's go 2nd!
+
+296
+00:12:44,194 --> 00:12:47,069
+-Second. Second!
+-Let's get up!
+
+297
+00:12:47,483 --> 00:12:49,155
+-Now one two three
+- wake up!
+
+298
+00:12:54,674 --> 00:12:56,768
+- Head of the Second and Second!
+
+299
+00:13:00,711 --> 00:13:03,562
+-2nd song 2nd!!
+
+300
+00:13:03,680 --> 00:13:05,531
+-Let's go second?
+-2nd, 2nd!
+
+301
+00:13:05,890 --> 00:13:07,414
+-Yeah~ Let's go second
+
+302
+00:13:07,602 --> 00:13:09,226
+- Go! Go! Go!
+
+303
+00:13:11,726 --> 00:13:13,030
+-Oh, it falls!
+
+304
+00:13:13,210 --> 00:13:14,695
+-Falling! Fall!
+
+305
+00:13:17,669 --> 00:13:19,059
+-Come on soon!!
+
+306
+00:13:20,075 --> 00:13:21,445
+- okay okay
+-Let's go!
+
+307
+00:13:22,023 --> 00:13:24,500
+-Hey Yoshiro Takemoto
+-I'll go first.
+
+308
+00:13:25,576 --> 00:13:27,717
+-Oh, it falls! Fall!
+
+309
+00:13:27,999 --> 00:13:30,944
+-Enter
+-Go in
+
+310
+00:13:37,964 --> 00:13:39,925
+-Move carefully.
+
+311
+00:13:41,875 --> 00:13:43,117
+- OK?
+
+312
+00:13:45,146 --> 00:13:46,326
+- arrived
+
+313
+00:13:50,112 --> 00:13:51,776
+-Give me some water.
+
+314
+00:13:52,120 --> 00:13:53,158
+-Ah! water?
+
+315
+00:13:56,737 --> 00:13:58,245
+-Give me
+
+316
+00:13:59,229 --> 00:14:00,526
+- here
+
+317
+00:14:05,795 --> 00:14:07,405
+-It's too hot
+
+318
+00:14:25,465 --> 00:14:27,582
+-Oh, it's too hot here
+
+319
+00:14:33,938 --> 00:14:35,172
+- It's too hot
+
+320
+00:14:40,866 --> 00:14:42,179
+-Ah Take
+
+321
+00:14:42,866 --> 00:14:45,163
+-Now it's okay, go to the room.
+
+322
+00:14:45,745 --> 00:14:47,260
+-I'm so sorry today
+
+323
+00:14:48,300 --> 00:14:50,120
+- Good night
+
+324
+00:15:02,788 --> 00:15:04,593
+-What are you doing?
+
+325
+00:15:05,877 --> 00:15:08,673
+-There is no empty room now.
+
+326
+00:15:10,299 --> 00:15:11,236
+-What?
+
+327
+00:15:15,053 --> 00:15:17,209
+-There is no empty room now.
+
+328
+00:15:32,703 --> 00:15:34,289
+-What are you doing?
+
+329
+00:15:51,585 --> 00:15:52,866
+-Stay still
+
+330
+00:15:53,804 --> 00:15:55,163
+-Call
+
+331
+00:15:57,132 --> 00:15:58,757
+-Don't take it
+
+332
+00:15:59,805 --> 00:16:00,897
+-What are you doing?
+
+333
+00:16:01,287 --> 00:16:02,662
+-What are you doing on the phone for?
+
+334
+00:16:04,451 --> 00:16:05,718
+-Takeda
+
+335
+00:16:08,405 --> 00:16:09,764
+-What are you doing?
+
+336
+00:16:16,417 --> 00:16:17,901
+- What are you doing
+
+337
+00:16:21,651 --> 00:16:22,994
+- Do not
+
+338
+00:16:33,749 --> 00:16:35,093
+-Takeda
+
+339
+00:16:35,453 --> 00:16:36,617
+-What are you doing
+
+340
+00:16:37,445 --> 00:16:38,836
+-Stay still
+
+341
+00:16:39,333 --> 00:16:41,051
+- I do not like it.
+- Please stop it
+
+342
+00:16:41,418 --> 00:16:42,949
+-You can't do this.
+
+343
+00:16:43,661 --> 00:16:45,364
+-Stay calm.
+
+344
+00:16:51,717 --> 00:16:53,327
+- Do not
+
+345
+00:16:54,337 --> 00:16:55,619
+-Should I do this?
+
+346
+00:16:55,900 --> 00:16:58,282
+-Takeda
+-I'm married...
+
+347
+00:16:59,653 --> 00:17:01,332
+-It doesn't matter.
+
+348
+00:17:05,318 --> 00:17:06,498
+- stop it
+
+349
+00:17:07,303 --> 00:17:08,334
+- stop
+
+350
+00:17:08,826 --> 00:17:10,116
+-I want
+
+351
+00:17:11,701 --> 00:17:13,373
+- I am resting
+
+352
+00:17:15,032 --> 00:17:16,539
+-It's really pretty.
+
+353
+00:17:17,180 --> 00:17:18,657
+-Takeda
+- stop it
+
+354
+00:17:36,152 --> 00:17:37,559
+- Please stop it
+
+355
+00:17:38,589 --> 00:17:39,597
+-Takeda
+
+356
+00:17:45,166 --> 00:17:47,525
+-Stop it.
+-Get your hands off
+
+357
+00:17:50,150 --> 00:17:51,510
+- Wait
+
+358
+00:17:57,963 --> 00:17:59,252
+- Do not
+
+359
+00:17:59,792 --> 00:18:01,362
+-I'm married.
+
+360
+00:18:03,852 --> 00:18:05,328
+- Do not
+
+361
+00:18:09,701 --> 00:18:11,482
+-Does it smell good
+
+362
+00:18:15,029 --> 00:18:16,193
+- no way...
+
+363
+00:18:23,008 --> 00:18:24,485
+-No.. No..
+
+364
+00:18:32,421 --> 00:18:33,546
+- stop..
+
+365
+00:18:33,632 --> 00:18:34,819
+- stop it..
+
+366
+00:18:38,240 --> 00:18:39,717
+-Open it.
+
+367
+00:18:40,724 --> 00:18:41,936
+- stop it...
+
+368
+00:18:43,612 --> 00:18:44,847
+- stop..
+
+369
+00:18:45,175 --> 00:18:46,918
+-Please do not
+
+370
+00:18:47,730 --> 00:18:48,995
+-Good legs.
+
+371
+00:18:52,770 --> 00:18:55,465
+- Do not
+-No... Mr. Takeda
+
+372
+00:18:57,129 --> 00:18:58,450
+- no..
+
+373
+00:19:00,334 --> 00:19:01,459
+- stop..
+
+374
+00:19:06,020 --> 00:19:07,363
+-Don't do that.
+
+375
+00:19:19,718 --> 00:19:21,429
+- Stop Mr. Takeda.
+
+376
+00:19:30,890 --> 00:19:32,591
+- Please stop it
+
+377
+00:19:33,568 --> 00:19:35,357
+- do not do that
+
+378
+00:19:36,959 --> 00:19:38,568
+-Stop it, Mr. Takeda.
+
+379
+00:19:43,292 --> 00:19:44,924
+-Please do not
+
+380
+00:19:45,104 --> 00:19:46,182
+- no..
+
+381
+00:19:49,444 --> 00:19:50,968
+- Do not..
+
+382
+00:20:10,477 --> 00:20:12,735
+-Please stop..
+
+383
+00:20:16,809 --> 00:20:18,957
+-Turn around
+
+384
+00:20:23,408 --> 00:20:25,266
+- stop..
+- stop..
+
+385
+00:20:27,509 --> 00:20:28,743
+- Do not..
+
+386
+00:21:00,967 --> 00:21:02,600
+- stop..
+
+387
+00:21:10,165 --> 00:21:11,954
+-Take this off
+
+388
+00:21:20,731 --> 00:21:22,286
+- Take this off too
+
+389
+00:21:22,568 --> 00:21:23,575
+- no..
+
+390
+00:21:43,654 --> 00:21:44,709
+- no..
+
+391
+00:21:51,132 --> 00:21:52,452
+-Takeda...
+
+392
+00:22:15,292 --> 00:22:17,261
+-This is not possible, Mr. Takeda...
+
+393
+00:22:18,230 --> 00:22:19,480
+- stop..
+
+394
+00:22:26,249 --> 00:22:27,983
+-Don't look...
+
+395
+00:22:33,473 --> 00:22:34,856
+-You're already wet.
+
+396
+00:22:36,887 --> 00:22:39,215
+-It's really wet
+- no..
+
+397
+00:22:45,406 --> 00:22:46,471
+- I do not like it
+
+398
+00:22:46,658 --> 00:22:47,916
+-Very wet.
+
+399
+00:23:01,304 --> 00:23:02,921
+- Please stop..
+
+400
+00:23:21,021 --> 00:23:23,216
+-It's really...
+
+401
+00:23:34,940 --> 00:23:36,190
+- Stop it...
+
+402
+00:23:36,533 --> 00:23:37,783
+- Do not..
+
+403
+00:23:38,602 --> 00:23:40,360
+-Awesome pussy.
+
+404
+00:23:47,498 --> 00:23:48,732
+- stop..
+
+405
+00:23:51,615 --> 00:23:52,904
+-I can't..
+
+406
+00:23:57,711 --> 00:23:59,616
+-Ah.. No.. No.. No..
+
+407
+00:24:04,805 --> 00:24:06,063
+-Please stop...
+
+408
+00:24:07,016 --> 00:24:08,594
+- no..
+
+409
+00:24:17,820 --> 00:24:19,546
+-I can't stand it.
+
+410
+00:24:21,536 --> 00:24:23,200
+-Please look at it
+
+411
+00:24:24,590 --> 00:24:25,965
+-Please stop
+
+412
+00:24:27,411 --> 00:24:28,606
+- stop..
+
+413
+00:24:29,113 --> 00:24:30,363
+-No more...
+
+414
+00:24:30,575 --> 00:24:32,152
+- Really pretty
+
+415
+00:24:32,730 --> 00:24:34,144
+-It's really pretty
+
+416
+00:24:46,162 --> 00:24:47,803
+-Please suck me...
+
+417
+00:24:48,787 --> 00:24:50,100
+-Takeda
+
+418
+00:25:02,778 --> 00:25:04,098
+- more..
+
+419
+00:25:16,272 --> 00:25:17,967
+-I'll touch you too
+
+420
+00:25:29,244 --> 00:25:31,377
+-No... Mr. Takeda
+
+421
+00:25:47,867 --> 00:25:49,788
+-You're so cheap.
+
+422
+00:26:19,321 --> 00:26:20,688
+-You really feel it.
+
+423
+00:26:27,824 --> 00:26:29,886
+-No more. Takeda...
+
+424
+00:26:30,480 --> 00:26:31,565
+- no..
+
+425
+00:26:34,034 --> 00:26:35,135
+-I want to put it
+
+426
+00:26:35,393 --> 00:26:36,471
+- no..
+
+427
+00:26:38,586 --> 00:26:40,586
+- I really can't..
+
+428
+00:26:41,855 --> 00:26:43,558
+-Stop it now..
+
+429
+00:26:44,605 --> 00:26:46,098
+- Do not..
+
+430
+00:26:46,488 --> 00:26:49,042
+-Please ask me for a condom...
+
+431
+00:26:49,917 --> 00:26:51,791
+-Use a condom...
+
+432
+00:26:53,073 --> 00:26:54,744
+-Even a condom...
+
+433
+00:26:56,526 --> 00:26:58,706
+-Use a condom
+
+434
+00:27:03,018 --> 00:27:04,409
+- no..
+
+435
+00:27:10,008 --> 00:27:11,922
+-No more...
+
+436
+00:27:15,869 --> 00:27:16,893
+- stop..
+
+437
+00:27:19,549 --> 00:27:21,033
+-It's a great tightening...
+
+438
+00:27:22,584 --> 00:27:24,209
+-Use a condom...
+
+439
+00:27:25,021 --> 00:27:26,060
+- no way...
+
+440
+00:27:26,584 --> 00:27:28,505
+-I feel so good
+
+441
+00:27:44,337 --> 00:27:45,563
+- no..
+
+442
+00:27:47,796 --> 00:27:50,492
+-No... Please, even a condom.
+
+443
+00:27:51,618 --> 00:27:52,852
+- no..
+
+444
+00:28:04,841 --> 00:28:06,012
+-Oh, really good..
+
+445
+00:28:19,496 --> 00:28:21,117
+-I'll go back.
+
+446
+00:28:24,875 --> 00:28:26,839
+-Get down.
+
+447
+00:28:31,429 --> 00:28:32,768
+- stop..
+
+448
+00:28:38,647 --> 00:28:39,966
+-No... stop it.
+
+449
+00:28:43,601 --> 00:28:45,633
+-Go deeper.
+
+450
+00:28:47,370 --> 00:28:49,272
+-Akari
+-It's a huge tightening.
+
+451
+00:28:51,772 --> 00:28:53,257
+-Oh, no.
+
+452
+00:29:04,431 --> 00:29:06,354
+- You shouldn't move like that...
+
+453
+00:29:22,104 --> 00:29:23,809
+-I'll make it more intense
+
+454
+00:29:29,708 --> 00:29:32,002
+-No.. No..
+
+455
+00:29:35,884 --> 00:29:37,887
+-Are you gone?
+
+456
+00:29:45,276 --> 00:29:47,864
+- Do not
+- Do not..
+
+457
+00:29:53,661 --> 00:29:55,048
+-I'll do more.
+
+458
+00:29:59,345 --> 00:30:01,132
+-Oh, it feels good
+
+459
+00:30:07,918 --> 00:30:09,119
+-The phone...
+
+460
+00:30:16,786 --> 00:30:18,495
+-Don't just take it
+
+461
+00:30:20,497 --> 00:30:22,323
+- Oh I feel good
+
+462
+00:30:32,954 --> 00:30:35,669
+-Oh, it's cheap
+- no...
+
+463
+00:30:36,470 --> 00:30:37,935
+- Do not..
+
+464
+00:31:07,740 --> 00:31:09,016
+- Feel good?
+
+465
+00:31:13,176 --> 00:31:15,089
+-It was wrapped inside...
+
+466
+00:31:20,675 --> 00:31:23,019
+-I'll do more, Mr. Akari.
+
+467
+00:31:25,532 --> 00:31:26,538
+- Do not..
+
+468
+00:31:27,065 --> 00:31:28,832
+- Please do not do that..
+
+469
+00:31:29,402 --> 00:31:30,906
+-Please give me...
+
+470
+00:31:32,905 --> 00:31:34,926
+-So tight.
+
+471
+00:31:38,428 --> 00:31:40,469
+-No more..
+
+472
+00:31:55,679 --> 00:31:57,920
+-No no
+
+473
+00:32:12,192 --> 00:32:13,833
+-Takeda...
+
+474
+00:32:13,980 --> 00:32:15,230
+- No..
+
+475
+00:32:15,464 --> 00:32:16,778
+-I'll make it stronger
+
+476
+00:32:23,214 --> 00:32:24,991
+- Oh I feel good
+
+477
+00:32:26,106 --> 00:32:28,196
+- I really like it.
+
+478
+00:32:29,983 --> 00:32:33,166
+-Not inside..
+-Do you feel good?
+
+479
+00:32:33,420 --> 00:32:35,101
+- Do not do it Do not do it..
+
+480
+00:32:53,044 --> 00:32:54,929
+-It was full inside.
+
+481
+00:33:04,752 --> 00:33:06,374
+-Lie down...
+
+482
+00:33:13,602 --> 00:33:15,755
+-No more.
+
+483
+00:33:21,302 --> 00:33:23,307
+-I'll do more
+-Please stop...
+
+484
+00:33:23,659 --> 00:33:26,598
+-Now please...
+- no...
+
+485
+00:33:27,467 --> 00:33:29,274
+-So deep
+
+486
+00:33:30,427 --> 00:33:32,190
+-Husband doesn't do this, right?
+
+487
+00:33:37,171 --> 00:33:39,041
+-I'll make it more intense
+
+488
+00:34:00,347 --> 00:34:02,056
+- Oh, that's great...
+
+489
+00:34:17,751 --> 00:34:18,825
+- stop..
+
+490
+00:34:20,192 --> 00:34:21,442
+- stop..
+
+491
+00:34:21,569 --> 00:34:22,838
+- stop..
+
+492
+00:34:50,677 --> 00:34:53,949
+-No.. No.. .. No...
+
+493
+00:35:14,587 --> 00:35:15,895
+- really good..
+
+494
+00:35:29,258 --> 00:35:31,251
+-No.. it's so deep
+
+495
+00:35:34,522 --> 00:35:36,417
+-Ah... it's awesome...
+
+496
+00:35:36,847 --> 00:35:38,761
+-Oh deeply...
+
+497
+00:35:53,119 --> 00:35:55,043
+-Ah... it's very deep...
+
+498
+00:36:02,833 --> 00:36:04,658
+-Oh no...
+
+499
+00:36:48,435 --> 00:36:49,626
+- no..
+
+500
+00:36:55,049 --> 00:36:56,260
+- no...
+
+501
+00:36:57,031 --> 00:36:59,033
+-Akari feels great.
+
+502
+00:36:59,912 --> 00:37:01,729
+-I really feel it.
+
+503
+00:37:07,460 --> 00:37:09,032
+-Oh, I'll get it
+
+504
+00:37:10,517 --> 00:37:11,719
+-Ah.. cheap again
+
+505
+00:38:23,715 --> 00:38:25,756
+-12:15
+
+506
+00:38:28,071 --> 00:38:29,897
+-Are you still drinking...
+
+507
+00:38:37,683 --> 00:38:39,606
+-When are you coming in
+
+508
+00:38:42,243 --> 00:38:43,981
+-Oh, it would be crazy
+
+509
+00:38:54,053 --> 00:38:56,016
+-I feel good...
+
+510
+00:39:01,850 --> 00:39:03,569
+-I'll make you feel better
+
+511
+00:39:30,319 --> 00:39:32,233
+-Would you like to answer the phone?
+
+512
+00:39:40,882 --> 00:39:42,796
+-Don't take a minute
+-Hello?
+
+513
+00:39:44,193 --> 00:39:45,697
+- Hello!?
+
+514
+00:39:47,562 --> 00:39:48,764
+-Tsumugi?
+
+515
+00:39:49,677 --> 00:39:51,503
+- Hello?
+
+516
+00:39:54,500 --> 00:39:56,072
+- I can not hear you?
+
+517
+00:39:58,767 --> 00:39:59,929
+-Can't you hear?
+
+518
+00:40:04,814 --> 00:40:06,806
+- Hello?
+- Hello?
+
+519
+00:40:09,609 --> 00:40:10,840
+- Hello?
+
+520
+00:40:12,373 --> 00:40:13,535
+-Eh?
+
+521
+00:40:14,559 --> 00:40:16,844
+- what?
+- what? I can not hear you
+
+522
+00:40:19,852 --> 00:40:21,942
+- Hello
+-Are you listening?
+
+523
+00:40:24,155 --> 00:40:27,113
+-Why not?
+- Sorry
+
+524
+00:40:27,944 --> 00:40:30,024
+-Please call me later
+
+525
+00:40:30,636 --> 00:40:31,853
+<font face="a Gothic 16">- Hello</font>
+
+526
+00:40:33,269 --> 00:40:34,675
+- Hello
+
+527
+00:40:35,496 --> 00:40:37,283
+- Hello!!
+
+528
+00:41:09,473 --> 00:41:11,162
+-What are you doing?
+
+529
+00:41:12,559 --> 00:41:14,791
+-No... don't take it.
+-Very good.
+
+530
+00:41:17,555 --> 00:41:19,528
+-Do not take
+
+531
+00:41:29,840 --> 00:41:31,256
+-Did you hang up again?
+
+532
+00:41:31,750 --> 00:41:33,469
+-This person really
+
+533
+00:41:38,895 --> 00:41:40,736
+-I heard a strange sound.
+
+534
+00:41:46,039 --> 00:41:48,607
+-Take it...
+
+535
+00:41:51,846 --> 00:41:53,936
+-What the hell are you doing?
+
+536
+00:41:54,258 --> 00:41:55,488
+-It's crazy.
+
+537
+00:41:57,379 --> 00:42:00,630
+-What's going on?
+-What's going on?
+
+538
+00:42:02,184 --> 00:42:04,459
+-Don't stop
+
+539
+00:42:06,043 --> 00:42:08,113
+-Look at Akari.
+
+540
+00:42:10,160 --> 00:42:12,001
+-Don't really shoot
+
+541
+00:42:12,236 --> 00:42:13,906
+-Then this?
+
+542
+00:42:14,521 --> 00:42:16,298
+-Please stop.
+
+543
+00:42:16,574 --> 00:42:17,994
+-Stop it
+
+544
+00:42:19,383 --> 00:42:21,867
+-Look here.
+- Do not
+
+545
+00:42:44,054 --> 00:42:45,851
+-It's so sticky.
+
+546
+00:42:48,634 --> 00:42:50,055
+-It's so sticky
+
+547
+00:42:53,968 --> 00:42:55,288
+- no..
+
+548
+00:42:55,762 --> 00:42:57,708
+-Akari is so wet
+
+549
+00:42:59,662 --> 00:43:01,513
+- Look at this
+- no..
+
+550
+00:43:08,031 --> 00:43:09,468
+- face..
+
+551
+00:43:09,965 --> 00:43:11,059
+- Do not
+
+552
+00:43:21,280 --> 00:43:22,717
+-Please stop...
+
+553
+00:43:27,030 --> 00:43:28,585
+-Don't touch me like that
+
+554
+00:43:29,288 --> 00:43:31,061
+- no..
+-I'll touch you
+
+555
+00:43:31,460 --> 00:43:32,694
+- No..
+
+556
+00:43:35,695 --> 00:43:37,320
+-It's so sticky.
+
+557
+00:43:38,758 --> 00:43:40,375
+-Now look back.
+
+558
+00:43:46,712 --> 00:43:47,891
+-More more
+
+559
+00:43:48,204 --> 00:43:49,805
+-Turn around.
+-Do not take
+
+560
+00:43:57,648 --> 00:43:58,726
+- please..
+
+561
+00:43:59,233 --> 00:44:00,609
+-I'll take it up close
+
+562
+00:44:01,430 --> 00:44:03,250
+- I'll take it closer
+
+563
+00:44:06,934 --> 00:44:08,223
+-Don't touch me
+
+564
+00:44:11,852 --> 00:44:13,265
+-Don't stop now.
+
+565
+00:44:14,961 --> 00:44:16,219
+- hip
+
+566
+00:44:16,922 --> 00:44:18,016
+-It's really wet
+
+567
+00:44:18,842 --> 00:44:19,849
+-Nice to see
+
+568
+00:44:28,022 --> 00:44:29,498
+-Your legs are smooth.
+
+569
+00:44:31,923 --> 00:44:32,983
+-I can't see...
+
+570
+00:44:34,825 --> 00:44:36,082
+-I'll wash it.
+
+571
+00:44:36,653 --> 00:44:37,949
+-I'll stop it
+
+572
+00:44:49,783 --> 00:44:51,266
+-Stop that...
+
+573
+00:44:52,829 --> 00:44:54,126
+- stop..
+
+574
+00:44:55,985 --> 00:44:57,227
+- stop it..
+
+575
+00:45:01,742 --> 00:45:02,992
+<font face="a Gothic 16">- Oh I can't stand it</font>
+
+576
+00:45:03,913 --> 00:45:05,124
+-Stop the cock.
+
+577
+00:45:05,820 --> 00:45:07,117
+-Please stop sleeping.
+
+578
+00:45:09,443 --> 00:45:10,911
+-Do more.
+
+579
+00:45:11,114 --> 00:45:12,130
+- I see..
+
+580
+00:45:13,732 --> 00:45:15,037
+-Really pretty
+
+581
+00:45:22,831 --> 00:45:24,487
+-Now lay down.
+
+582
+00:45:43,247 --> 00:45:44,349
+-Seeing like this
+
+583
+00:45:45,294 --> 00:45:46,419
+-That's a really good expression.
+
+584
+00:45:47,318 --> 00:45:48,724
+-Wash it well
+
+585
+00:45:54,073 --> 00:45:55,479
+-Do it so deeply
+
+586
+00:46:02,409 --> 00:46:04,031
+-I keep washing.
+
+587
+00:46:09,570 --> 00:46:10,733
+- amazing
+
+588
+00:46:16,355 --> 00:46:17,987
+- Will you stop?
+
+589
+00:46:19,698 --> 00:46:21,245
+-You look good.
+
+590
+00:46:25,646 --> 00:46:27,326
+-I'll touch it too
+
+591
+00:46:31,387 --> 00:46:32,864
+-Stop it now..
+
+592
+00:46:35,747 --> 00:46:36,903
+- stop it..
+
+593
+00:46:45,260 --> 00:46:46,792
+-That's a lot.
+
+594
+00:46:47,273 --> 00:46:48,952
+-Now... deeply suck.
+
+595
+00:46:56,493 --> 00:46:58,359
+-Let's sit down now.
+
+596
+00:46:59,860 --> 00:47:01,226
+-Get up.
+
+597
+00:47:05,297 --> 00:47:06,732
+-Please wash more
+
+598
+00:47:08,427 --> 00:47:09,997
+-Come on.
+
+599
+00:47:11,088 --> 00:47:12,635
+-Suck it.
+
+600
+00:47:25,136 --> 00:47:26,260
+-Continue.
+
+601
+00:47:37,810 --> 00:47:39,310
+- That's really nice
+
+602
+00:47:43,401 --> 00:47:44,871
+-Hold it by hand
+
+603
+00:47:52,743 --> 00:47:53,907
+-Very good.
+
+604
+00:47:55,056 --> 00:47:56,423
+-Still standing...
+
+605
+00:48:06,603 --> 00:48:08,299
+-Suck a lot
+
+606
+00:48:12,370 --> 00:48:13,651
+-Please deepen
+
+607
+00:48:39,722 --> 00:48:40,956
+- you're good
+
+608
+00:48:45,058 --> 00:48:46,307
+-Keep sucking.
+
+609
+00:49:31,341 --> 00:49:32,614
+-Good.
+
+610
+00:49:49,141 --> 00:49:50,602
+-Ah.
+
+611
+00:50:04,516 --> 00:50:05,821
+-Ah.
+
+612
+00:50:07,579 --> 00:50:09,477
+<font face="a gothic 16" color="
+
+613
+00:50:12,974 --> 00:50:14,115
+-Ah.
+
+614
+00:50:14,489 --> 00:50:15,513
+-Ah...I think it's going to be cheap...
+
+615
+00:50:16,091 --> 00:50:19,419
+-Oh, cheap... cheap... cheap...
+
+616
+00:50:31,758 --> 00:50:33,141
+-Take it all.
+
+617
+00:50:39,940 --> 00:50:41,064
+- Really
+
+618
+00:50:41,354 --> 00:50:42,658
+- together
+
+619
+00:50:43,096 --> 00:50:44,471
+-I did it at the hotel.
+
+620
+00:51:15,260 --> 00:51:16,400
+-It looks good.
+
+621
+00:51:17,455 --> 00:51:24,857
+IPX-389
+JAMAKAV.COM Ab Subtitled
+<font color="
+
+622
+00:51:28,245 --> 00:51:34,994
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsumugi
+
+623
+00:51:53,640 --> 00:51:55,210
+-What are you doing...
+
+624
+00:52:03,992 --> 00:52:05,734
+-Come in quickly...
+
+625
+00:52:39,356 --> 00:52:41,075
+-You don't want to... again?
+
+626
+00:52:41,901 --> 00:52:43,487
+-No more.
+
+627
+00:52:45,421 --> 00:52:47,413
+-Akari is alone in that place.
+
+628
+00:52:49,709 --> 00:52:51,412
+-Look, you're still erect.
+
+629
+00:52:54,412 --> 00:52:56,123
+- Isn't that what you want?
+
+630
+00:53:05,015 --> 00:53:06,046
+-Want?
+
+631
+00:53:42,815 --> 00:53:44,134
+-Wait a minute...
+
+632
+00:53:46,891 --> 00:53:48,321
+-Touch it
+
+633
+00:53:57,256 --> 00:53:58,460
+-Do you want?
+
+634
+00:54:07,560 --> 00:54:09,286
+-I'm so excited.
+
+635
+00:55:02,259 --> 00:55:03,711
+-I'm excited.
+
+636
+00:55:22,676 --> 00:55:24,058
+-Do you want this?
+
+637
+00:55:42,550 --> 00:55:44,059
+-Do you want to put it in?
+
+638
+00:55:44,901 --> 00:55:45,987
+-I feel good...
+
+639
+00:55:46,510 --> 00:55:48,956
+-It's really simple.
+
+640
+00:55:49,081 --> 00:55:50,159
+- No..
+
+641
+00:55:50,886 --> 00:55:52,386
+-Let's do more
+
+642
+00:55:56,412 --> 00:55:57,958
+- stick your ass out
+
+643
+00:56:08,507 --> 00:56:10,577
+-This makes it deeper
+
+644
+00:56:10,936 --> 00:56:13,467
+- more..
+- more..
+
+645
+00:56:40,052 --> 00:56:41,654
+-I'll have fun in the evening
+
+646
+00:56:42,168 --> 00:56:43,419
+-Let's enjoy it together
+
+647
+00:56:45,489 --> 00:56:47,052
+-Let's make it feel better.
+
+648
+00:56:49,044 --> 00:56:50,708
+-Stick out your butt
+
+649
+00:56:51,958 --> 00:56:53,904
+-That's why.
+
+650
+00:56:55,435 --> 00:56:57,411
+-Now... listen to one leg.
+
+651
+00:57:00,396 --> 00:57:02,099
+-Look at it.
+
+652
+00:57:05,615 --> 00:57:07,279
+-It's really crap.
+
+653
+00:57:13,735 --> 00:57:15,292
+-It's really nice to do this.
+
+654
+00:58:02,452 --> 00:58:04,108
+- I don't know now.
+
+655
+00:58:11,041 --> 00:58:12,884
+-I'll wash her pussy.
+
+656
+00:58:18,877 --> 00:58:20,361
+-Oh no...
+
+657
+00:58:39,393 --> 00:58:40,635
+- no..
+
+658
+00:58:53,234 --> 00:58:54,952
+-Makes it thrilling
+
+659
+00:59:08,976 --> 00:59:10,077
+- Oh I feel good
+
+660
+00:59:10,633 --> 00:59:12,289
+-I'll make you wild
+
+661
+00:59:12,843 --> 00:59:14,413
+-Oh no...
+
+662
+00:59:14,617 --> 00:59:15,749
+-I'll do three
+
+663
+00:59:22,258 --> 00:59:23,445
+-No... I'm going crazy.
+
+664
+00:59:31,056 --> 00:59:33,041
+-Ah...I'm going crazy.
+
+665
+00:59:40,754 --> 00:59:41,801
+- Good mood?
+
+666
+00:59:53,667 --> 00:59:54,690
+-Get up
+
+667
+01:00:11,380 --> 01:00:12,927
+- I'll put you in a wild
+
+668
+01:00:38,290 --> 01:00:39,446
+- What is it?
+
+669
+01:00:41,720 --> 01:00:43,041
+- Good mood?
+
+670
+01:00:52,825 --> 01:00:53,848
+-Look at me
+
+671
+01:00:54,794 --> 01:00:56,153
+-Do you feel good?
+
+672
+01:01:04,440 --> 01:01:05,760
+-I'll do more
+
+673
+01:01:19,203 --> 01:01:20,594
+-Push me more.
+
+674
+01:01:50,196 --> 01:01:51,900
+-Now put your hand over there
+
+675
+01:01:53,555 --> 01:01:55,024
+-Stick out your butt.
+
+676
+01:02:38,050 --> 01:02:39,652
+-Don't stay still.
+
+677
+01:02:43,312 --> 01:02:44,586
+-How big is it?
+
+678
+01:02:44,797 --> 01:02:46,140
+-Is it bigger than your husband's?
+
+679
+01:02:50,318 --> 01:02:51,575
+-Come on.
+
+680
+01:02:54,333 --> 01:02:55,958
+- Suck in comfort
+
+681
+01:03:16,455 --> 01:03:18,143
+-Suck deeply
+
+682
+01:03:21,608 --> 01:03:23,100
+-What are you doing?
+
+683
+01:03:38,188 --> 01:03:39,696
+-Turn around
+
+684
+01:03:40,861 --> 01:03:42,603
+-I can't stand it.
+
+685
+01:03:51,156 --> 01:03:52,524
+-Wide open.
+
+686
+01:04:02,554 --> 01:04:03,897
+- no..
+
+687
+01:04:05,914 --> 01:04:07,789
+-What makes you feel so good?
+
+688
+01:04:19,331 --> 01:04:20,839
+-I'll put it in
+
+689
+01:04:25,097 --> 01:04:26,941
+-I really feel good
+
+690
+01:04:32,438 --> 01:04:34,008
+-Ah...no...
+
+691
+01:04:36,188 --> 01:04:37,507
+-I think it's going to be...
+
+692
+01:04:38,727 --> 01:04:39,969
+-Ah cheap..
+
+693
+01:04:40,438 --> 01:04:41,969
+- ah.. cheap!!
+
+694
+01:05:15,927 --> 01:05:17,076
+-It's overflowing.
+
+695
+01:05:19,329 --> 01:05:21,368
+-Ah..
+
+696
+01:05:21,610 --> 01:05:23,017
+-I really can't...
+
+697
+01:05:29,152 --> 01:05:30,394
+-Look, it's still big.
+
+698
+01:05:41,565 --> 01:05:42,846
+-Sit behind you.
+
+699
+01:05:50,255 --> 01:05:51,723
+-Very sticky.
+
+700
+01:06:04,144 --> 01:06:06,176
+-Oh no...
+-I can't stand it anymore...
+
+701
+01:06:07,066 --> 01:06:08,253
+- okay?
+
+702
+01:06:09,494 --> 01:06:10,860
+-Not enough
+
+703
+01:06:19,390 --> 01:06:20,702
+-Can't you stand it?
+
+704
+01:06:42,714 --> 01:06:44,112
+-I'll do it again and again.
+
+705
+01:07:13,463 --> 01:07:14,870
+-I'll wrap it once more
+
+706
+01:07:16,174 --> 01:07:17,440
+<font face="a gothic 16">- ah.. cheap..</font>
+
+707
+01:07:29,830 --> 01:07:34,814
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+708
+01:07:45,355 --> 01:07:46,792
+-Another bunch.
+
+709
+01:07:52,556 --> 01:07:54,169
+-It's packed inside.
+
+710
+01:07:55,588 --> 01:07:57,018
+-It's really greasy.
+
+711
+01:08:00,012 --> 01:08:01,340
+-I still want it.
+
+712
+01:08:01,590 --> 01:08:02,785
+- No..
+
+713
+01:08:07,704 --> 01:08:09,039
+-Do you want more?
+
+714
+01:08:14,665 --> 01:08:16,275
+-Sticky inside
+
+715
+01:08:37,704 --> 01:08:38,985
+-Put your hand over there.
+
+716
+01:08:39,945 --> 01:08:41,562
+- stick your butt out
+
+717
+01:08:41,954 --> 01:08:43,352
+-I'll do it one more time
+
+718
+01:08:44,329 --> 01:08:45,406
+-No more...
+
+719
+01:08:46,141 --> 01:08:47,563
+-No more..
+
+720
+01:08:48,665 --> 01:08:51,000
+-What's still going on like this
+
+721
+01:08:51,906 --> 01:08:53,438
+-If you do it anymore, it will break.
+
+722
+01:08:53,922 --> 01:08:55,797
+-I want it like this
+
+723
+01:09:04,988 --> 01:09:06,472
+-No more...
+
+724
+01:09:07,386 --> 01:09:09,323
+-I think I'm going crazy...
+
+725
+01:09:36,261 --> 01:09:38,128
+Ah- I feel good..♥
+
+726
+01:09:51,444 --> 01:09:54,046
+-Hey, hey, are you alone?
+
+727
+01:09:58,296 --> 01:09:59,960
+- Then I'll wash her pussy
+
+728
+01:10:08,290 --> 01:10:10,157
+-I will send you more
+
+729
+01:10:17,402 --> 01:10:18,699
+-I feel good
+
+730
+01:10:24,769 --> 01:10:26,386
+-I'll do more
+
+731
+01:10:46,063 --> 01:10:47,445
+- Oh I feel good
+
+732
+01:11:11,642 --> 01:11:13,142
+-Push me more.
+
+733
+01:11:19,259 --> 01:11:20,720
+-Deep down
+
+734
+01:11:43,143 --> 01:11:44,642
+-Oh, I can't stand it.
+
+735
+01:11:49,315 --> 01:11:51,048
+-Oh, cheap again!
+
+736
+01:12:02,537 --> 01:12:07,459
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+737
+01:12:14,216 --> 01:12:15,826
+- I've wrapped up again
+
+738
+01:12:46,986 --> 01:12:52,721
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+739
+01:12:56,127 --> 01:12:58,394
+Tsu...mu...gi...
+
+740
+01:13:06,763 --> 01:13:08,286
+-Look at me
+
+741
+01:13:42,768 --> 01:13:44,190
+-Stick your tongue out
+
+742
+01:14:07,088 --> 01:14:08,611
+-You're good at kissing.
+
+743
+01:14:09,830 --> 01:14:11,393
+-It's a dirty kiss.
+
+744
+01:14:15,797 --> 01:14:16,992
+- kiss Me
+
+745
+01:14:17,836 --> 01:14:18,852
+- more
+
+746
+01:14:47,897 --> 01:14:49,561
+-Nipple is a server.
+
+747
+01:15:03,550 --> 01:15:05,042
+-I really feel it.
+
+748
+01:15:12,352 --> 01:15:14,102
+- You feel so much
+
+749
+01:15:15,984 --> 01:15:17,625
+-I feel good..♥
+
+750
+01:15:22,867 --> 01:15:23,976
+-Soft
+
+751
+01:15:24,187 --> 01:15:25,195
+-More..♥
+
+752
+01:15:26,562 --> 01:15:28,617
+-Very good..♥
+
+753
+01:15:32,211 --> 01:15:33,421
+-I'll keep it.
+
+754
+01:15:45,941 --> 01:15:47,730
+-Good scent
+
+755
+01:16:06,882 --> 01:16:07,975
+-I feel good..♥
+
+756
+01:16:08,648 --> 01:16:09,905
+-I feel good..♥
+
+757
+01:16:10,296 --> 01:16:11,843
+-I'll wash it a little more
+
+758
+01:16:22,666 --> 01:16:24,103
+<font face="a gothic 16" color="
+-Feel more.
+
+759
+01:16:51,745 --> 01:16:52,972
+-Oh no...
+
+760
+01:17:00,131 --> 01:17:01,467
+-I feel good..♥
+
+761
+01:17:15,090 --> 01:17:16,152
+-Oh no...
+
+762
+01:17:28,703 --> 01:17:30,046
+-Let's do it now.
+
+763
+01:17:45,853 --> 01:17:47,047
+-Oh, more.♥
+
+764
+01:17:54,342 --> 01:17:55,686
+-Oh awesome..♥
+
+765
+01:18:01,334 --> 01:18:02,466
+-Oh awesome..♥
+
+766
+01:18:02,772 --> 01:18:04,287
+-Ah...I'll suck your dick..♥
+
+767
+01:18:13,927 --> 01:18:15,341
+- You look really good
+
+768
+01:18:37,644 --> 01:18:38,761
+-I feel good..♥
+
+769
+01:18:43,347 --> 01:18:44,761
+-I feel good..♥
+
+770
+01:19:21,821 --> 01:19:23,437
+-Come here now.
+
+771
+01:19:23,969 --> 01:19:25,430
+-Look at me and do it
+
+772
+01:19:36,296 --> 01:19:37,702
+-It's a really nice face.
+
+773
+01:19:54,644 --> 01:19:56,230
+-Make it more active
+
+774
+01:20:09,468 --> 01:20:11,328
+-More vigorously
+
+775
+01:20:42,428 --> 01:20:45,116
+-Let's do it more vigorously.
+
+776
+01:20:52,368 --> 01:20:53,626
+-I feel good
+
+777
+01:20:57,086 --> 01:20:59,056
+-A lot of nipples?
+
+778
+01:21:03,878 --> 01:21:05,378
+- I'm making it irritating
+
+779
+01:21:07,511 --> 01:21:08,980
+-Do you do this to your husband?
+
+780
+01:21:09,401 --> 01:21:10,581
+-I don't...
+
+781
+01:21:10,964 --> 01:21:13,230
+-It's only for you.
+
+782
+01:21:13,660 --> 01:21:15,105
+-Then do more.
+
+783
+01:21:23,698 --> 01:21:25,424
+-That's what it is.
+
+784
+01:21:26,245 --> 01:21:28,198
+-You're really good.
+
+785
+01:21:33,747 --> 01:21:35,982
+-I'll suck your cock now..♥
+
+786
+01:22:17,477 --> 01:22:18,766
+-Oh, that's really amazing.
+
+787
+01:22:20,680 --> 01:22:22,281
+-Ah, my cock got bigger.♥
+
+788
+01:22:29,436 --> 01:22:30,779
+<font face="a gothic 16">- oh awesome</font>
+
+789
+01:22:40,053 --> 01:22:41,444
+-Oh, that's awesome
+
+790
+01:22:51,603 --> 01:22:53,408
+-How about it?
+
+791
+01:22:55,167 --> 01:22:56,948
+-It's so delicious..♥
+
+792
+01:22:57,307 --> 01:22:59,510
+-Your husband doesn't stand like this?
+
+793
+01:23:01,579 --> 01:23:03,008
+-My husband... like this...
+
+794
+01:23:04,250 --> 01:23:05,313
+-No..♥
+
+795
+01:23:05,787 --> 01:23:07,397
+-Mine is good.
+
+796
+01:23:15,704 --> 01:23:17,142
+-Oh awesome
+
+797
+01:23:18,397 --> 01:23:19,499
+-Awesome
+
+798
+01:23:22,656 --> 01:23:23,928
+-Awesome
+
+799
+01:23:24,687 --> 01:23:26,499
+- Now let's try another pose
+
+800
+01:23:29,156 --> 01:23:31,366
+-I'll excite you in a different position.
+
+801
+01:23:54,095 --> 01:23:55,244
+-Ah.. I like it..♥
+
+802
+01:23:59,987 --> 01:24:00,995
+-Ah.. I like it..♥
+
+803
+01:24:15,670 --> 01:24:16,873
+-Ah.. I like it..♥
+
+804
+01:24:24,311 --> 01:24:25,451
+-Ah.. I like it..♥
+
+805
+01:24:35,430 --> 01:24:36,860
+-Ah.. Awesome..♥
+
+806
+01:24:39,179 --> 01:24:40,922
+-Ah.. Go.. Go.. Go..♥
+
+807
+01:24:48,605 --> 01:24:50,254
+-Ah, I'm going crazy..♥
+
+808
+01:24:51,386 --> 01:24:52,496
+<font face="a gothic 16" color="
+
+809
+01:24:56,714 --> 01:24:57,745
+-Ah.. No..♥
+
+810
+01:24:59,901 --> 01:25:01,745
+-Ah..... Go.. ♥
+
+811
+01:25:15,929 --> 01:25:17,226
+-I'm so excited.
+
+812
+01:25:17,429 --> 01:25:18,710
+-Ah... no more...
+
+813
+01:25:18,913 --> 01:25:21,616
+-What more?
+-I want it like this
+
+814
+01:25:21,843 --> 01:25:22,857
+-Ah.. No..♥
+
+815
+01:25:23,045 --> 01:25:24,561
+-Want?
+-I don't want...
+
+816
+01:25:24,881 --> 01:25:26,835
+-Actually, you want it.
+<font face="a gothic 19" color="
+
+817
+01:25:27,038 --> 01:25:28,232
+-Are you ashamed?
+
+818
+01:25:30,288 --> 01:25:31,499
+-Do more.
+
+819
+01:25:34,266 --> 01:25:35,485
+-Hold the cock.
+
+820
+01:25:41,578 --> 01:25:43,242
+-How do you want my cock?
+
+821
+01:25:47,992 --> 01:25:49,124
+-I can't tell you...
+
+822
+01:25:49,804 --> 01:25:51,843
+-I can't really say...
+
+823
+01:25:52,039 --> 01:25:53,492
+-I have to say I want it.
+
+824
+01:25:57,672 --> 01:25:59,179
+-It's so wet
+
+825
+01:26:04,474 --> 01:26:05,567
+-Ah.. No..♥
+
+826
+01:26:05,849 --> 01:26:07,411
+-It's very wet
+
+827
+01:26:09,428 --> 01:26:12,131
+<font face="a gothic 16" color="
+
+828
+01:26:15,264 --> 01:26:17,053
+-It's sticky
+
+829
+01:26:19,246 --> 01:26:21,058
+-Come up now.
+
+830
+01:26:31,005 --> 01:26:32,419
+-Move yourself
+
+831
+01:26:34,239 --> 01:26:35,654
+-Move it.
+
+832
+01:26:43,885 --> 01:26:45,510
+-I can help.
+
+833
+01:26:52,811 --> 01:26:54,263
+-Move it.
+
+834
+01:26:56,537 --> 01:26:59,248
+-Ah.. I'm going crazy. Please put it in..♥
+
+835
+01:27:00,725 --> 01:27:02,295
+-You're honest now.
+
+836
+01:27:08,200 --> 01:27:09,505
+-Ah.. I went in..♥
+
+837
+01:27:10,739 --> 01:27:12,692
+-Did you want to do that?
+
+838
+01:27:32,777 --> 01:27:33,917
+- Move it
+
+839
+01:27:34,300 --> 01:27:36,026
+- like this
+-Ah.. No..♥
+
+840
+01:27:36,230 --> 01:27:37,855
+-Oh.. don't move...
+
+841
+01:27:37,956 --> 01:27:39,143
+-Then do it yourself
+
+842
+01:27:40,079 --> 01:27:41,602
+-Then I'll move.
+
+843
+01:27:41,822 --> 01:27:43,118
+-Ah.. No..♥
+
+844
+01:27:48,103 --> 01:27:50,759
+-Ah.. No..♥
+-It's really tight
+
+845
+01:27:52,572 --> 01:27:54,299
+-Ah.. No..♥
+
+846
+01:28:00,728 --> 01:28:02,016
+-Ah.
+
+847
+01:28:06,697 --> 01:28:08,658
+- I'll put it in more depth
+
+848
+01:28:14,079 --> 01:28:15,275
+-Ah, deeply embedded..♥
+
+849
+01:28:15,840 --> 01:28:17,145
+-Ah.. No..♥
+
+850
+01:28:18,566 --> 01:28:20,207
+-You can't?
+
+851
+01:28:21,152 --> 01:28:22,895
+-You're moving on your own.
+
+852
+01:28:26,939 --> 01:28:28,525
+-Ah.. I like it..♥
+
+853
+01:28:31,612 --> 01:28:33,870
+-Do you do this?
+-Ah.. I can't..♥
+
+854
+01:28:34,159 --> 01:28:35,972
+-Move yourself
+
+855
+01:28:48,177 --> 01:28:49,669
+-You wanted to do that.
+
+856
+01:29:03,068 --> 01:29:05,661
+<font face="a gothic 16" color="
+
+857
+01:29:05,935 --> 01:29:06,950
+-Ah.. I like it..♥
+
+858
+01:29:07,638 --> 01:29:10,857
+-Oh, go away. Go away. ♥
+
+859
+01:29:11,038 --> 01:29:12,100
+-Ah.. No..♥
+
+860
+01:29:18,851 --> 01:29:20,039
+-You're gone.
+
+861
+01:29:37,064 --> 01:29:39,009
+-Your pussy is really big.
+
+862
+01:29:39,872 --> 01:29:41,177
+-Ah.. I like it..♥
+
+863
+01:29:51,593 --> 01:29:53,007
+-Ah.. I like it..♥
+
+864
+01:29:55,577 --> 01:29:57,327
+-Ah... so good..♥
+
+865
+01:30:01,994 --> 01:30:03,189
+<font face="a gothic 16" color="
+
+866
+01:30:04,580 --> 01:30:06,407
+-Ah.. I'm going crazy..♥
+
+867
+01:30:09,259 --> 01:30:11,080
+-Ah...I'm gone..♥
+
+868
+01:30:38,460 --> 01:30:39,788
+-Ah.. I like it..♥
+
+869
+01:31:09,173 --> 01:31:11,275
+-Ah.. I like it..♥
+
+870
+01:31:16,022 --> 01:31:19,875
+-Try a different attitude.
+
+871
+01:31:51,732 --> 01:31:53,005
+-Ah.. I like it..♥
+
+872
+01:31:56,521 --> 01:31:58,216
+-Ah.. I love you so much..♥
+
+873
+01:32:04,750 --> 01:32:06,172
+-Ah.. I like it..♥
+
+874
+01:32:07,563 --> 01:32:09,102
+<font face="a gothic 16">- makes you feel better</font>
+
+875
+01:32:13,887 --> 01:32:15,871
+-I'll make it more intense
+
+876
+01:32:16,723 --> 01:32:19,387
+-Ah.. I like it..♥
+-Ah cheap... cheap
+
+877
+01:32:44,640 --> 01:32:46,397
+-I'll put it like this
+
+878
+01:32:46,654 --> 01:32:49,224
+-I'll put it in like this one more time
+
+879
+01:32:49,560 --> 01:32:50,715
+-Akari
+
+880
+01:32:51,841 --> 01:32:53,060
+-Oh, no.. ♥
+
+881
+01:32:53,990 --> 01:32:55,482
+-Ah.. No..♥
+
+882
+01:32:59,890 --> 01:33:01,078
+-Ah.. I like it..♥
+
+883
+01:33:39,863 --> 01:33:41,730
+-Your legs are really smooth.
+
+884
+01:33:42,013 --> 01:33:43,849
+- I'll put Akari-chan again
+
+885
+01:33:44,646 --> 01:33:46,349
+-I'll drive you
+
+886
+01:33:55,216 --> 01:33:56,521
+-Ah.. I like it..♥
+
+887
+01:33:57,075 --> 01:33:59,021
+-Ah.. I'm going crazy..♥
+
+888
+01:34:12,747 --> 01:34:14,302
+-I'll put it in a little bit more
+
+889
+01:34:14,918 --> 01:34:15,988
+-More
+
+890
+01:34:17,090 --> 01:34:18,167
+-Ah.. I can't....♥
+
+891
+01:34:18,863 --> 01:34:20,238
+-Oh, go away. No.. ♥
+
+892
+01:34:23,413 --> 01:34:24,522
+-Ah.. I like it..♥
+
+893
+01:34:29,280 --> 01:34:30,983
+-I'll drive you more vigorously
+
+894
+01:34:40,230 --> 01:34:41,488
+- can you see it getting hit?
+
+895
+01:34:44,519 --> 01:34:46,198
+-Do you get deeper like this?
+
+896
+01:34:46,956 --> 01:34:48,065
+- like this
+
+897
+01:34:49,692 --> 01:34:51,567
+-Go deeper.
+
+898
+01:34:52,339 --> 01:34:53,831
+- like this
+
+899
+01:34:55,929 --> 01:34:57,366
+-Ah.. I like it..♥
+
+900
+01:35:04,602 --> 01:35:06,657
+-Ah.. No..♥
+
+901
+01:35:19,882 --> 01:35:23,186
+-Ah.. No.. No..♥
+
+902
+01:35:25,305 --> 01:35:28,321
+-Ah.. It's really awesome....♥
+
+903
+01:35:40,134 --> 01:35:41,376
+-Go over there.
+
+904
+01:35:44,039 --> 01:35:45,257
+-Go up.
+
+905
+01:35:53,391 --> 01:35:54,719
+- Push me
+
+906
+01:35:55,824 --> 01:35:57,433
+-Push me more.
+
+907
+01:35:59,282 --> 01:36:00,618
+-Get down
+
+908
+01:36:04,407 --> 01:36:05,673
+-Oh awesome
+
+909
+01:36:15,421 --> 01:36:16,671
+-Ah.. No....♥
+
+910
+01:36:17,077 --> 01:36:18,655
+-I can't stop yet.
+
+911
+01:36:19,741 --> 01:36:21,210
+-Oh, please do more..♥
+
+912
+01:36:22,515 --> 01:36:24,093
+-Ah.. more..♥
+
+913
+01:36:28,181 --> 01:36:29,439
+-Ah.. No..♥
+
+914
+01:36:41,792 --> 01:36:43,191
+-Ah.. go away..♥
+
+915
+01:36:48,564 --> 01:36:50,805
+<font face="a gothic 16" color="
+
+916
+01:36:54,988 --> 01:36:56,136
+-Ah.. go away..♥
+
+917
+01:37:02,072 --> 01:37:03,228
+-Show me your face
+
+918
+01:37:20,308 --> 01:37:21,659
+-Ah.. No..♥
+
+919
+01:37:25,205 --> 01:37:26,432
+-Ah.. I like it..♥
+
+920
+01:37:29,111 --> 01:37:30,627
+-Ah.. I like it..♥
+
+921
+01:37:54,832 --> 01:37:56,254
+-I really feel good
+
+922
+01:37:59,507 --> 01:38:00,999
+-I feel really good
+
+923
+01:38:02,460 --> 01:38:04,210
+-It's an amazing piece.
+
+924
+01:38:05,476 --> 01:38:07,374
+-Really pretty face
+
+925
+01:38:20,241 --> 01:38:21,936
+- Make it violent
+
+926
+01:38:30,147 --> 01:38:31,881
+-Ah cheap
+
+927
+01:38:41,501 --> 01:38:43,118
+-Ah, please pack a lot..♥
+
+928
+01:38:48,775 --> 01:38:49,930
+-I'll do more
+
+929
+01:38:50,076 --> 01:38:51,091
+- more..
+
+930
+01:38:56,123 --> 01:38:57,521
+-It's not over yet.
+
+931
+01:39:08,314 --> 01:39:10,143
+-Too much.
+
+932
+01:39:10,564 --> 01:39:11,970
+-Go away like that.
+
+933
+01:39:19,652 --> 01:39:21,214
+-I'll do it in a different posture.
+
+934
+01:39:22,394 --> 01:39:24,238
+-Come up
+
+935
+01:39:36,373 --> 01:39:38,349
+-Ah.. It's very deep..♥
+
+936
+01:39:39,267 --> 01:39:41,860
+-Then move yourself.
+
+937
+01:39:42,633 --> 01:39:43,673
+<font face="a Gothic 16">- Come on..</font>
+
+938
+01:39:48,347 --> 01:39:49,800
+-Move yourself
+
+939
+01:39:50,754 --> 01:39:52,113
+-Move faster.
+
+940
+01:39:55,238 --> 01:39:56,832
+-Ah.. I like it..♥
+
+941
+01:39:59,376 --> 01:40:00,946
+-I'm standing on my nipples.
+
+942
+01:40:03,562 --> 01:40:05,843
+-Move more actively
+
+943
+01:40:10,024 --> 01:40:11,166
+-Ah.. I like it..♥
+
+944
+01:40:11,627 --> 01:40:13,314
+-Is that so good?
+
+945
+01:40:17,119 --> 01:40:19,072
+-You're moving yourself.
+
+946
+01:40:31,111 --> 01:40:33,236
+-You're really moving on your own.
+
+947
+01:40:33,822 --> 01:40:37,196
+-I'll make you feel better
+<font face="a gothic 19" color="
+
+948
+01:40:38,528 --> 01:40:39,543
+-Go wild
+
+949
+01:40:46,076 --> 01:40:47,669
+-Oh, I can't stand it..♥
+
+950
+01:40:55,276 --> 01:40:57,721
+-Ah, I'm going to go..♥
+
+951
+01:41:04,374 --> 01:41:05,804
+-Ah.. go away..♥
+
+952
+01:41:08,765 --> 01:41:10,655
+-Ah. No. No..♥
+
+953
+01:41:21,308 --> 01:41:22,800
+-Ah.. I'm suggesting..♥
+
+954
+01:41:32,857 --> 01:41:35,576
+-Oh.. Please keep giving me a head.♥
+
+955
+01:41:36,365 --> 01:41:38,014
+-Oh, I can't stand it..♥
+
+956
+01:41:38,233 --> 01:41:40,264
+<font face="a Gothic 16">- Do you want to continue?
+-Oh, it's awesome..♥
+
+957
+01:41:43,092 --> 01:41:45,381
+-Your pussy is very erect.
+
+958
+01:41:55,048 --> 01:41:56,329
+-I'll put you in more
+
+959
+01:42:08,371 --> 01:42:09,840
+-Ah.. I like it..♥
+
+960
+01:42:14,625 --> 01:42:16,093
+-It's tight.
+
+961
+01:42:16,570 --> 01:42:18,492
+-Ah.. It's the best.. ♥
+
+962
+01:42:34,485 --> 01:42:35,704
+-Ah.. I like it..♥
+
+963
+01:42:38,680 --> 01:42:40,548
+-I'll make it more and more
+
+964
+01:42:47,933 --> 01:42:49,534
+-Ah.. It's the best.. ♥
+
+965
+01:42:51,111 --> 01:42:52,597
+<font face="a gothic 16" color="
+
+966
+01:42:52,690 --> 01:42:53,964
+-Oh, I can't stand it..♥
+
+967
+01:42:56,488 --> 01:42:58,214
+-Ah. I like it. ♥
+
+968
+01:43:14,376 --> 01:43:15,852
+-Very cheap.
+
+969
+01:43:21,040 --> 01:43:22,555
+-Look, it's packed.
+
+970
+01:43:24,360 --> 01:43:25,954
+-Still stuck.
+
+971
+01:43:26,436 --> 01:43:28,124
+-The pussy is covered.
+
+972
+01:43:35,509 --> 01:43:37,150
+-Can't you stand it?
+
+973
+01:43:51,400 --> 01:43:53,165
+-Oh, it's awesome..♥
+
+974
+01:44:10,206 --> 01:44:12,948
+-Ah.. No.. I think my hair is getting weird..♥
+
+975
+01:45:09,891 --> 01:45:11,492
+<font face="a gothic 16" color="
+
+976
+01:45:15,525 --> 01:45:17,244
+-I think it'll be cheap
+
+977
+01:45:21,213 --> 01:45:22,596
+-Ah cheap
+
+978
+01:45:36,107 --> 01:45:41,028
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+979
+01:46:06,165 --> 01:46:09,212
+-Ah.. It's amazing, so you wrapped it up..♥♥
+
+980
+01:46:38,832 --> 01:46:44,715
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+981
+01:47:11,720 --> 01:47:13,056
+- there..
+
+982
+01:47:14,345 --> 01:47:16,188
+<font face="a gothic 16" color="
+
+983
+01:47:51,632 --> 01:47:53,218
+-Boss..
+
+984
+01:48:11,899 --> 01:48:13,196
+-Oh.. Director.
+- Huh?
+
+985
+01:48:50,561 --> 01:48:52,022
+-Oh, I can't stand it..♥♥
+
+986
+01:48:52,421 --> 01:48:54,006
+-Director. I can't..♥
+
+987
+01:49:05,217 --> 01:49:06,889
+-You can feel it right?
+
+988
+01:49:14,699 --> 01:49:16,097
+-Ah.. Awesome..♥
+
+989
+01:49:21,285 --> 01:49:23,948
+-I'm already standing..♥
+
+990
+01:49:48,161 --> 01:49:49,638
+-Ah.. Very big ♥
+
+991
+01:49:55,466 --> 01:49:56,615
+- suck more
+
+992
+01:50:01,380 --> 01:50:03,271
+-It's a great tongue.
+
+993
+01:50:08,537 --> 01:50:09,584
+-Awesome
+
+994
+01:50:27,434 --> 01:50:28,497
+-Awesome
+
+995
+01:50:32,036 --> 01:50:33,333
+-Oh, it's amazing
+
+996
+01:50:43,453 --> 01:50:44,640
+-Get up now.
+
+997
+01:50:51,951 --> 01:50:53,303
+-I can't stand it...
+
+998
+01:50:53,959 --> 01:50:57,427
+-Push your hips more.
+
+999
+01:51:01,035 --> 01:51:02,590
+-Quickly push me
+
+1000
+01:51:04,097 --> 01:51:05,660
+-Ah.. Director..♥
+
+1001
+01:51:11,640 --> 01:51:12,709
+-Ah.. No ♥
+
+1002
+01:51:18,147 --> 01:51:19,272
+-No.. Ah..♥
+
+1003
+01:51:36,350 --> 01:51:37,920
+<font face="a gothic 16" color="
+
+1004
+01:51:45,166 --> 01:51:46,205
+-Now...
+
+1005
+01:51:46,791 --> 01:51:48,119
+-Now I'll put you in
+
+1006
+01:51:50,150 --> 01:51:51,556
+-Stick out your butt.
+
+1007
+01:51:54,603 --> 01:51:55,728
+-Ah.. Awesome..♥
+
+1008
+01:52:09,343 --> 01:52:10,718
+-Ah.. I like it..♥
+
+1009
+01:52:20,064 --> 01:52:21,752
+-Oh, that's a great deal.
+
+1010
+01:52:22,845 --> 01:52:23,923
+-Ah.. I like it..♥
+
+1011
+01:52:32,382 --> 01:52:33,578
+-I think I'm going..♥
+
+1012
+01:52:33,726 --> 01:52:35,304
+-Ah.. No.. No... ♥
+
+1013
+01:53:17,597 --> 01:53:19,042
+<font face="a gothic 16" color="
+
+1014
+01:53:21,229 --> 01:53:22,588
+-Ah.. I like it..♥
+
+1015
+01:53:22,979 --> 01:53:24,933
+-Ah.. I like it..♥
+
+1016
+01:53:33,055 --> 01:53:35,422
+-Ah.. I'm really going to go....♥
+
+1017
+01:53:40,536 --> 01:53:41,723
+-Ah.. go away. ♥
+
+1018
+01:53:49,714 --> 01:53:51,488
+-I'll do three more
+
+1019
+01:53:52,551 --> 01:53:53,809
+-Ah.. No..♥
+
+1020
+01:53:55,902 --> 01:53:57,167
+-Oh, I can't stand it..♥
+
+1021
+01:54:02,894 --> 01:54:05,081
+-Ah... I think I'm going crazy..♥
+
+1022
+01:54:09,035 --> 01:54:10,629
+<font face="a gothic 16" color="
+
+1023
+01:54:38,887 --> 01:54:40,192
+-Ah..♥
+
+1024
+01:54:51,305 --> 01:54:53,196
+-Let's take this off
+
+1025
+01:54:59,872 --> 01:55:01,294
+-I'll wash her pussy.
+
+1026
+01:55:20,752 --> 01:55:22,158
+-So good..♥
+
+1027
+01:55:26,978 --> 01:55:28,041
+-I like it..♥
+
+1028
+01:55:39,903 --> 01:55:40,941
+-Ah.. No. ♥
+
+1029
+01:55:41,082 --> 01:55:43,246
+-I think it's going to be great..♥
+
+1030
+01:55:46,786 --> 01:55:49,910
+-Go away. Go away. Go away. ♥
+
+1031
+01:56:13,901 --> 01:56:15,479
+<font face="a gothic 16" color="
+
+1032
+01:56:27,014 --> 01:56:28,459
+-I like it..♥
+
+1033
+01:56:33,178 --> 01:56:34,413
+-So good..♥
+
+1034
+01:56:41,388 --> 01:56:42,521
+-Oh, good
+
+1035
+01:56:47,365 --> 01:56:48,818
+-I think it's going to be cheap
+
+1036
+01:56:50,226 --> 01:56:51,554
+-Cheap..
+
+1037
+01:57:14,742 --> 01:57:14,841
+Exodus
+
+1038
+01:57:14,842 --> 01:57:14,941
+Business trip
+
+1039
+01:57:14,942 --> 01:57:15,041
+Destination
+
+1040
+01:57:15,042 --> 01:57:15,141
+Destination
+
+1041
+01:57:15,142 --> 01:57:15,241
+Destination
+
+1042
+01:57:15,242 --> 01:57:15,341
+<font face="a gothic 16" color="
+section
+
+1043
+01:57:15,342 --> 01:57:15,441
+Destination
+Fold
+
+1044
+01:57:15,442 --> 01:57:15,541
+Destination
+Two-fold
+
+1045
+01:57:15,542 --> 01:57:15,641
+Destination
+Two-fold
+
+1046
+01:57:15,642 --> 01:57:15,741
+Destination
+Mourning
+
+1047
+01:57:15,742 --> 01:57:15,841
+Destination
+A sergeant's boss
+
+1048
+01:57:15,842 --> 01:57:15,941
+<font face="a gothic 16" color="
+To the boss
+
+1049
+01:57:15,942 --> 01:57:16,041
+Destination
+To the boss
+
+1050
+01:57:16,042 --> 01:57:16,141
+Destination
+Night on the boss
+
+1051
+01:57:16,142 --> 01:57:16,241
+Destination
+Overnight at the boss
+
+1052
+01:57:16,242 --> 01:57:16,341
+Destination
+Overnight at the boss
+
+1053
+01:57:16,342 --> 01:57:16,441
+Destination
+<font color="
+
+1054
+01:57:16,442 --> 01:57:16,541
+Destination
+A few times overnight at the boss
+
+1055
+01:57:16,542 --> 01:57:16,641
+Destination
+A few times overnight at my boss
+
+1056
+01:57:16,642 --> 01:57:16,741
+Destination
+Over and over again at my boss
+
+1057
+01:57:16,742 --> 01:57:16,841
+Destination
+Over and over again at my boss
+
+1058
+01:57:16,842 --> 01:57:16,941
+Destination
+<font color="
+
+1059
+01:57:16,942 --> 01:57:17,041
+Destination
+I've been jealous of my boss over and over again.
+
+1060
+01:57:17,042 --> 01:57:17,141
+Destination
+I've been jealous of my boss over and over again.
+
+1061
+01:57:17,142 --> 01:57:17,241
+Destination
+I'm buying it many times overnight at my boss
+
+1062
+01:57:17,242 --> 01:57:17,341
+Destination
+Creampie several times over night in a boss
+
+1063
+01:57:17,342 --> 01:57:17,441
+Destination
+<font color="
+
+1064
+01:57:17,442 --> 01:57:17,541
+Destination
+I've been creampied many times overnight at my boss
+
+1065
+01:57:17,542 --> 01:57:17,641
+Destination
+I've been creampied many times overnight at my boss
+
+1066
+01:57:17,642 --> 01:57:17,741
+Destination
+A god who has been creampied many times over night by a boss
+
+1067
+01:57:17,742 --> 01:57:17,841
+Destination
+Newcomer who has been creampied many times overnight by the boss
+
+1068
+01:57:17,842 --> 01:57:17,941
+<font face="a gothic 16" color="
+Newcomer who has been creampied many times overnight by the boss
+
+1069
+01:57:17,942 --> 01:57:18,041
+Destination
+Newcomer woman who has been creampied many times overnight by a boss
+
+1070
+01:57:18,042 --> 01:57:18,141
+Destination
+A newcomer woman who has been creampied many times over night by a boss
+
+1071
+01:57:18,142 --> 01:57:18,241
+Destination
+A newcomer woman who has been creampied many times over night by a boss
+
+1072
+01:57:18,242 --> 01:57:18,341
+Destination
+<font color="
+
+1073
+01:57:18,342 --> 01:57:18,441
+Destination
+Newcomer woman employee who was creampied many times overnight by the boss of the temple
+
+1074
+01:57:18,442 --> 01:57:18,541
+Destination
+Newcomer woman employee who was creampied many times overnight by the boss of the temple
+
+1075
+01:57:18,542 --> 01:57:18,641
+Destination
+Newcomer woman temple fire who was creampied many times overnight by a boss
+
+1076
+01:57:18,642 --> 01:57:18,742
+Destination
+<font color="
+
+1077
+01:57:18,743 --> 01:57:18,842
+Destination
+Newcomer woman temple light that has been creampied many times overnight at a boss
+
+1078
+01:57:18,843 --> 01:57:18,942
+Destination
+Newcomer woman who has been creampied many times overnight at the boss of the temple piles up temple lights
+
+1079
+01:57:18,943 --> 01:57:19,042
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+
+1080
+01:57:19,043 --> 01:57:19,142
+Destination
+<font color="
+
+1081
+01:57:19,143 --> 01:57:19,242
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+
+1082
+01:57:19,243 --> 01:57:19,342
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+I
+
+1083
+01:57:19,343 --> 01:57:19,442
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IP
+
+1084
+01:57:19,443 --> 01:57:19,542
+Destination
+<font color="
+IPX
+
+1085
+01:57:19,543 --> 01:57:19,642
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-
+
+1086
+01:57:19,643 --> 01:57:19,742
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-3
+
+1087
+01:57:19,743 --> 01:57:19,842
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-38
+
+1088
+01:57:19,843 --> 01:57:19,942
+Destination
+<font color="
+IPX-389
+
+1089
+01:57:19,943 --> 01:57:20,042
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389
+
+1090
+01:57:20,043 --> 01:57:20,142
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389
+
+1091
+01:57:20,143 --> 01:57:20,242
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Ah
+
+1092
+01:57:20,243 --> 01:57:20,342
+<font face="a gothic 16" color="
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Arca
+
+1093
+01:57:20,343 --> 01:57:20,442
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari
+
+1094
+01:57:20,443 --> 01:57:20,542
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari
+
+1095
+01:57:20,543 --> 01:57:20,642
+<font face="a gothic 16" color="
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akaritsu
+
+1096
+01:57:20,643 --> 01:57:20,742
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsum
+
+1097
+01:57:20,743 --> 01:57:20,842
+Destination
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsumugi
+
+1098
+01:57:20,843 --> 01:57:21,343
+<font face="a gothic 16" color="
+Newcomer woman who was creampied many times overnight at the boss of the temple piled up temple lights
+IPX-389 Akari Tsumugi
+
+1099
+01:57:31,360 --> 01:57:31,493
+I
+
+1100
+01:57:31,494 --> 01:57:31,626
+IP
+
+1101
+01:57:31,627 --> 01:57:31,760
+IPX
+
+1102
+01:57:31,761 --> 01:57:31,894
+IPX-
+
+1103
+01:57:31,895 --> 01:57:32,027
+IPX-3
+
+1104
+01:57:32,028 --> 01:57:32,161
+IPX-38
+
+1105
+01:57:32,162 --> 01:57:32,295
+IPX-389
+
+1106
+01:57:32,296 --> 01:57:32,428
+IPX-389
+
+1107
+01:57:32,429 --> 01:57:32,562
+IPX-389
+
+1108
+01:57:32,563 --> 01:57:32,696
+IPX-389
+<font color="
+
+1109
+01:57:32,697 --> 01:57:32,829
+IPX-389
+AND
+
+1110
+01:57:32,830 --> 01:57:32,963
+IPX-389
+JAM
+
+1111
+01:57:32,964 --> 01:57:33,097
+IPX-389
+JAMA
+
+1112
+01:57:33,098 --> 01:57:33,230
+IPX-389
+PLURAL
+
+1113
+01:57:33,231 --> 01:57:33,364
+IPX-389
+JAMAKA
+
+1114
+01:57:33,365 --> 01:57:33,497
+IPX-389
+JAMAKAV
+
+1115
+01:57:33,498 --> 01:57:33,631
+IPX-389
+JAMAKAV.
+
+1116
+01:57:33,632 --> 01:57:33,765
+IPX-389
+JAMAKAV.C
+
+1117
+01:57:33,766 --> 01:57:33,898
+IPX-389
+JAMAKAV.CO
+
+1118
+01:57:33,899 --> 01:57:34,032
+IPX-389
+JAMAKAV.COM
+
+1119
+01:57:34,033 --> 01:57:34,166
+IPX-389
+JAMAKAV.COM
+
+1120
+01:57:34,167 --> 01:57:34,299
+IPX-389
+JAMAKAV.COM Ah
+
+1121
+01:57:34,300 --> 01:57:34,433
+IPX-389
+JAMAKAV.COM AB
+
+1122
+01:57:34,434 --> 01:57:34,567
+IPX-389
+JAMAKAV.COM Abja
+
+1123
+01:57:34,568 --> 01:57:34,700
+<font face="a gothic 16">IPX-389
+JAMAKAV.COM Ab Subtitled
+
+1124
+01:57:34,701 --> 01:57:34,834
+IPX-389
+JAMAKAV.COM Ab Subtitled
+
+1125
+01:57:34,835 --> 01:57:34,967
+IPX-389
+JAMAKAV.COM Ab Subtitled
+
+1126
+01:57:34,968 --> 01:57:35,101
+IPX-389
+JAMAKAV.COM Ab Subtitled
+
+1127
+01:57:35,102 --> 01:57:35,235
+IPX-389
+JAMAKAV.COM Ab Subtitled
+beauty
+
+1128
+01:57:35,236 --> 01:57:35,368
+IPX-389
+JAMAKAV.COM Ab Subtitled
+<font color="
+
+1129
+01:57:35,369 --> 01:57:35,502
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Miuni
+
+1130
+01:57:35,503 --> 01:57:35,636
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Miuni
+
+1131
+01:57:35,637 --> 01:57:35,769
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Miuni
+
+1132
+01:57:35,770 --> 01:57:35,903
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+1133
+01:57:35,904 --> 01:57:36,204
+IPX-389
+JAMAKAV.COM Ab Subtitled
+Made by Miuni
+
+1134
+01:58:01,760 --> 01:58:04,385
+-I'll keep it secret today.
+
+1135
+01:58:28,355 --> 01:58:30,418
+END end..
