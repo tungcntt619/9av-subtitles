@@ -1,0 +1,27 @@
+1
+00:00:00,000 --> 00:00:03,000
+aisubs.app
+
+2
+01:43:57,140 --> 02:01:27,970
+It's so nice to be with you.
+
+3
+02:01:27,970 --> 02:01:28,970
+It's so nice to be with you.
+
+4
+02:01:28,970 --> 02:10:43,310
+Are you going to the bathroom?
+
+5
+02:10:43,310 --> 02:10:44,310
+Yeah.
+
+6
+02:10:44,310 --> 02:32:05,700
+I'm going to the bathroom.
+
+7
+02:32:05,700 --> 02:32:07,700
+I think I went to the bathroom the most in my life.
